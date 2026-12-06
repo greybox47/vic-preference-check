@@ -1,0 +1,5718 @@
+[
+ {
+  "s": "Albert Park",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 51117,
+  "f": 39890,
+  "i": 1851,
+  "t": 41741,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "DRAGWIDGE, Georgie",
+    "",
+    2230
+   ],
+   [
+    "SEMMENS, Sonya",
+    "The Greens",
+    9023
+   ],
+   [
+    "COOK, Andrew",
+    "Liberal",
+    15194
+   ],
+   [
+    "TAYLOR, Nina",
+    "Australian Labor Party",
+    7071
+   ],
+   [
+    "KING, Adrian William",
+    "",
+    781
+   ],
+   [
+    "LINDRUM, Tam",
+    "One Nation Victoria",
+    3956
+   ],
+   [
+    "BOLGER, Colleen",
+    "Victorian Socialists",
+    1635
+   ]
+  ],
+  "tcp": [
+   [
+    "SEMMENS, Sonya",
+    "The Greens",
+    18961
+   ],
+   [
+    "COOK, Andrew",
+    "Liberal",
+    20929
+   ]
+  ]
+ },
+ {
+  "s": "Ashwood",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 53131,
+  "f": 43530,
+  "i": 1725,
+  "t": 45255,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "UWIMANA, Enid",
+    "Family First",
+    751
+   ],
+   [
+    "RANDALL, Tim",
+    "The Greens",
+    7798
+   ],
+   [
+    "FREGON, Matt",
+    "Australian Labor Party",
+    7509
+   ],
+   [
+    "VAN DER EYNDEN, Jacob",
+    "Victorian Socialists",
+    1142
+   ],
+   [
+    "ZOGRAPHOS, Theo",
+    "Liberal",
+    20515
+   ],
+   [
+    "JOSHI, Hitendra K.",
+    "",
+    1969
+   ],
+   [
+    "MITCHELL, Steven",
+    "One Nation Victoria",
+    3846
+   ]
+  ],
+  "tcp": [
+   [
+    "FREGON, Matt",
+    "Australian Labor Party",
+    16250
+   ],
+   [
+    "ZOGRAPHOS, Theo",
+    "Liberal",
+    27276
+   ]
+  ]
+ },
+ {
+  "s": "Bass",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 57998,
+  "f": 50865,
+  "i": 1541,
+  "t": 52406,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "JOBE, Chris",
+    "Victorian Socialists",
+    1784
+   ],
+   [
+    "THORN, Sophie",
+    "The Greens",
+    6822
+   ],
+   [
+    "SCHELLEKENS, Nikole",
+    "One Nation Victoria",
+    15897
+   ],
+   [
+    "HALSTEAD, Rochelle",
+    "Liberal",
+    17889
+   ],
+   [
+    "CAUNEAC, Ben",
+    "Family First",
+    1022
+   ],
+   [
+    "BUCKINGHAM, Chris",
+    "Australian Labor Party",
+    7451
+   ]
+  ],
+  "tcp": [
+   [
+    "SCHELLEKENS, Nikole",
+    "One Nation Victoria",
+    18859
+   ],
+   [
+    "HALSTEAD, Rochelle",
+    "Liberal",
+    32006
+   ]
+  ]
+ },
+ {
+  "s": "Bayswater",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 51511,
+  "f": 43157,
+  "i": 2711,
+  "t": 45868,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "BLEAKNEY, Kayte",
+    "One Nation Victoria",
+    8677
+   ],
+   [
+    "KENNEDY, Jess",
+    "The Greens",
+    6311
+   ],
+   [
+    "BUXTON, Julie",
+    "Australian Labor Party",
+    8023
+   ],
+   [
+    "KITCHEN, David",
+    "Liberal",
+    16503
+   ],
+   [
+    "CLARKE, Mathew",
+    "",
+    639
+   ],
+   [
+    "HUBBARD, Naomi",
+    "Labour DLP",
+    269
+   ],
+   [
+    "FERGUSON, Alec",
+    "Victorian Socialists",
+    1500
+   ],
+   [
+    "COOMBES, Gary",
+    "Family First",
+    1235
+   ]
+  ],
+  "tcp": [
+   [
+    "BUXTON, Julie",
+    "Australian Labor Party",
+    16357
+   ],
+   [
+    "KITCHEN, David",
+    "Liberal",
+    26800
+   ]
+  ]
+ },
+ {
+  "s": "Bellarine",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 59824,
+  "f": 50943,
+  "i": 2640,
+  "t": 53583,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "WHITEHEAD, Callum",
+    "Liberal",
+    18663
+   ],
+   [
+    "MARCHANT, Alison",
+    "Australian Labor Party",
+    11430
+   ],
+   [
+    "MCRAE, Ross",
+    "One Nation Victoria",
+    9606
+   ],
+   [
+    "KEOGH, Ronan",
+    "Victorian Socialists",
+    600
+   ],
+   [
+    "LOCKHART, Kate",
+    "",
+    1176
+   ],
+   [
+    "MANUELL, Guy",
+    "Family First",
+    650
+   ],
+   [
+    "WILLIAMS, Dom",
+    "Socialist Alliance",
+    206
+   ],
+   [
+    "POPE, Mitch",
+    "The Greens",
+    8612
+   ]
+  ],
+  "tcp": [
+   [
+    "WHITEHEAD, Callum",
+    "Liberal",
+    30154
+   ],
+   [
+    "MARCHANT, Alison",
+    "Australian Labor Party",
+    20778
+   ]
+  ]
+ },
+ {
+  "s": "Benambra",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 51973,
+  "f": 43031,
+  "i": 2660,
+  "t": 45691,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "FUERY, Mike",
+    "Animal Justice Party",
+    887
+   ],
+   [
+    "PARTON, Graham",
+    "The Greens",
+    1850
+   ],
+   [
+    "YOUNG, Oliver",
+    "Australian Labor Party",
+    1682
+   ],
+   [
+    "VANGALEN, Alex",
+    "Victorian Socialists",
+    412
+   ],
+   [
+    "McKEEMAN, Lachie",
+    "",
+    13730
+   ],
+   [
+    "MARTIN, Steve",
+    "Liberal",
+    12031
+   ],
+   [
+    "SHEPPARD, Kellie",
+    "One Nation Victoria",
+    11551
+   ],
+   [
+    "PEPPER, Evette",
+    "Family First",
+    560
+   ],
+   [
+    "QUILTY, Tim",
+    "Libertarian (formerly Liberal Democrats)",
+    328
+   ]
+  ],
+  "tcp": [
+   [
+    "McKEEMAN, Lachie",
+    "",
+    21442
+   ],
+   [
+    "MARTIN, Steve",
+    "Liberal",
+    21589
+   ]
+  ]
+ },
+ {
+  "s": "Bendigo East",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 56152,
+  "f": 47231,
+  "i": 3242,
+  "t": 50473,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "JOHN, Des",
+    "Family First",
+    1380
+   ],
+   [
+    "DUNN, Bonnie",
+    "Animal Justice Party",
+    1277
+   ],
+   [
+    "NORSEN, Denali",
+    "Victorian Socialists",
+    1160
+   ],
+   [
+    "HAWKEN, Cheryl",
+    "One Nation Victoria",
+    10404
+   ],
+   [
+    "LETHLEAN, Andrew",
+    "The Nationals",
+    18224
+   ],
+   [
+    "WRIGHT, Liz",
+    "",
+    856
+   ],
+   [
+    "HOSKINS, Kristie",
+    "",
+    226
+   ],
+   [
+    "RICKWOOD, Tim",
+    "Australian Labor Party",
+    7995
+   ],
+   [
+    "TOLHURST, Michael",
+    "The Greens",
+    5709
+   ]
+  ],
+  "tcp": [
+   [
+    "LETHLEAN, Andrew",
+    "The Nationals",
+    31540
+   ],
+   [
+    "RICKWOOD, Tim",
+    "Australian Labor Party",
+    15691
+   ]
+  ]
+ },
+ {
+  "s": "Bendigo West",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 49735,
+  "f": 41747,
+  "i": 2259,
+  "t": 44006,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "SHALEVSKI, Tayne",
+    "Victorian Socialists",
+    2107
+   ],
+   [
+    "HUTCHINGS, David",
+    "The Nationals",
+    11609
+   ],
+   [
+    "TRANTER, Debra",
+    "Animal Justice Party",
+    1882
+   ],
+   [
+    "BALDWIN, Brenton",
+    "Australian Labor Party",
+    8188
+   ],
+   [
+    "SHAW, Liza",
+    "The Greens",
+    7191
+   ],
+   [
+    "HARISOPOULOS, Christos",
+    "Family First",
+    871
+   ],
+   [
+    "MORGAN, Ellen",
+    "One Nation Victoria",
+    9899
+   ]
+  ],
+  "tcp": [
+   [
+    "HUTCHINGS, David",
+    "The Nationals",
+    23839
+   ],
+   [
+    "BALDWIN, Brenton",
+    "Australian Labor Party",
+    17908
+   ]
+  ]
+ },
+ {
+  "s": "Bentleigh",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 54956,
+  "f": 47987,
+  "i": 1190,
+  "t": 49177,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "PUTT, Tynan",
+    "Liberal",
+    22252
+   ],
+   [
+    "VAINORAS, Tony",
+    "Citizens Party",
+    410
+   ],
+   [
+    "LONSING, Herbert",
+    "One Nation Victoria",
+    6351
+   ],
+   [
+    "PROCTOR, Claire",
+    "The Greens",
+    6335
+   ],
+   [
+    "STAIKOS, Nick",
+    "Australian Labor Party",
+    11271
+   ],
+   [
+    "KRUGER, Liam",
+    "Victorian Socialists",
+    1368
+   ]
+  ],
+  "tcp": [
+   [
+    "PUTT, Tynan",
+    "Liberal",
+    28937
+   ],
+   [
+    "STAIKOS, Nick",
+    "Australian Labor Party",
+    17816
+   ]
+  ]
+ },
+ {
+  "s": "Berwick",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 67010,
+  "f": 54498,
+  "i": 3193,
+  "t": 57691,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "KHAN, Rana",
+    "Australian Labor Party",
+    8159
+   ],
+   [
+    "DE SILVA, Roshan",
+    "The Greens",
+    7042
+   ],
+   [
+    "DE PAOLIS, Vincenzo",
+    "Family First",
+    1054
+   ],
+   [
+    "PIASTRINO, Michael",
+    "One Nation Victoria",
+    10351
+   ],
+   [
+    "BATTIN, Brad",
+    "Liberal",
+    26069
+   ],
+   [
+    "DOWLING, Scott",
+    "Citizens Party",
+    222
+   ],
+   [
+    "JOHN, David",
+    "",
+    344
+   ],
+   [
+    "AMARASIRI GUNAWARDANA, Nalinda",
+    "Victorian Socialists",
+    814
+   ],
+   [
+    "KING, Ethelyn",
+    "Libertarian (formerly Liberal Democrats)",
+    443
+   ]
+  ],
+  "tcp": [
+   [
+    "KHAN, Rana",
+    "Australian Labor Party",
+    15327
+   ],
+   [
+    "BATTIN, Brad",
+    "Liberal",
+    38694
+   ]
+  ]
+ },
+ {
+  "s": "Box Hill",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 52758,
+  "f": 45846,
+  "i": 1745,
+  "t": 47591,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "QIN, Aaron",
+    "The Greens",
+    7773
+   ],
+   [
+    "CHEUNG, Heena",
+    "",
+    2031
+   ],
+   [
+    "BAKER, Jamie",
+    "One Nation Victoria",
+    3865
+   ],
+   [
+    "HOUGUET, Sally",
+    "Liberal",
+    19973
+   ],
+   [
+    "McGRATH, Sue-Ellen",
+    "Labour DLP",
+    343
+   ],
+   [
+    "HAMER, Paul",
+    "Australian Labor Party",
+    9642
+   ],
+   [
+    "AFAJ, Saravina",
+    "Victorian Socialists",
+    1412
+   ],
+   [
+    "FAGG, Peter",
+    "Family First",
+    807
+   ]
+  ],
+  "tcp": [
+   [
+    "HOUGUET, Sally",
+    "Liberal",
+    26839
+   ],
+   [
+    "HAMER, Paul",
+    "Australian Labor Party",
+    19007
+   ]
+  ]
+ },
+ {
+  "s": "Brighton",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 50950,
+  "f": 42646,
+  "i": 1764,
+  "t": 44410,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "FAGAN, Alexander",
+    "One Nation Victoria",
+    3520
+   ],
+   [
+    "CASLEY, John",
+    "",
+    224
+   ],
+   [
+    "HAIN, Anthony",
+    "Libertarian (formerly Liberal Democrats)",
+    320
+   ],
+   [
+    "MULLAHY, Bridget",
+    "Australian Labor Party",
+    5205
+   ],
+   [
+    "SMITH, Jessica",
+    "Victorian Socialists",
+    1063
+   ],
+   [
+    "NEWBURY, James",
+    "Liberal",
+    24568
+   ],
+   [
+    "VINCENT, Barry",
+    "Family First",
+    243
+   ],
+   [
+    "BAIN, Ebony",
+    "The Greens",
+    7503
+   ]
+  ],
+  "tcp": [
+   [
+    "NEWBURY, James",
+    "Liberal",
+    29450
+   ],
+   [
+    "BAIN, Ebony",
+    "The Greens",
+    13196
+   ]
+  ]
+ },
+ {
+  "s": "Broadmeadows",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 51575,
+  "f": 35464,
+  "i": 3880,
+  "t": 39344,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "YOLBULAN, Mutullah Can",
+    "Victorian Socialists",
+    2565
+   ],
+   [
+    "EL YOUSSEF, Mohamad",
+    "",
+    614
+   ],
+   [
+    "DUZOVA, Baris",
+    "Liberal",
+    6713
+   ],
+   [
+    "NASIM, Maryam",
+    "The Greens",
+    6144
+   ],
+   [
+    "ELMUSTAPHA, Mohamad",
+    "",
+    811
+   ],
+   [
+    "MATTHEWS-WARD, Kathleen",
+    "Australian Labor Party",
+    9201
+   ],
+   [
+    "WILSON, Russell",
+    "Family First",
+    651
+   ],
+   [
+    "KEIRS, Ethan",
+    "One Nation Victoria",
+    6327
+   ],
+   [
+    "UNICOMB, Rachel",
+    "Animal Justice Party",
+    544
+   ],
+   [
+    "BOLTON, Sue",
+    "Socialist Alliance",
+    1894
+   ]
+  ],
+  "tcp": [
+   [
+    "DUZOVA, Baris",
+    "Liberal",
+    15388
+   ],
+   [
+    "MATTHEWS-WARD, Kathleen",
+    "Australian Labor Party",
+    20075
+   ]
+  ]
+ },
+ {
+  "s": "Brunswick",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 56194,
+  "f": 42776,
+  "i": 2094,
+  "t": 44870,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "FARMER, Naomi",
+    "Victorian Socialists",
+    7678
+   ],
+   [
+    "MARGELIS, John",
+    "Liberal",
+    5596
+   ],
+   [
+    "PULFORD, Adam",
+    "The Greens",
+    18826
+   ],
+   [
+    "HELMAN, Adam",
+    "One Nation Victoria",
+    2118
+   ],
+   [
+    "ROSE, India",
+    "Animal Justice Party",
+    748
+   ],
+   [
+    "STEGER, Gabe",
+    "Australian Labor Party",
+    6896
+   ],
+   [
+    "AMANATIDIS, Jack",
+    "",
+    228
+   ],
+   [
+    "YUAN, Melissa",
+    "",
+    686
+   ]
+  ],
+  "tcp": [
+   [
+    "PULFORD, Adam",
+    "The Greens",
+    31278
+   ],
+   [
+    "STEGER, Gabe",
+    "Australian Labor Party",
+    11498
+   ]
+  ]
+ },
+ {
+  "s": "Bulleen",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 51233,
+  "f": 42274,
+  "i": 2532,
+  "t": 44806,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "RUBLEE, Greg",
+    "",
+    872
+   ],
+   [
+    "LIGHTBODY, Tomas",
+    "The Greens",
+    5039
+   ],
+   [
+    "HARVEY, Bradley",
+    "Family First",
+    609
+   ],
+   [
+    "GUY, Matthew",
+    "Liberal",
+    22882
+   ],
+   [
+    "PALIOURAS, Amanda",
+    "",
+    377
+   ],
+   [
+    "TAFIDIS, Dimitrios",
+    "Victorian Socialists",
+    978
+   ],
+   [
+    "DALE, Tim",
+    "Australian Labor Party",
+    6229
+   ],
+   [
+    "ATHARI, Mahdi",
+    "One Nation Victoria",
+    5288
+   ]
+  ],
+  "tcp": [
+   [
+    "GUY, Matthew",
+    "Liberal",
+    30312
+   ],
+   [
+    "DALE, Tim",
+    "Australian Labor Party",
+    11957
+   ]
+  ]
+ },
+ {
+  "s": "Bundoora",
+  "u": "Saturday, 5 December 2026 16:45:03",
+  "e": 48975,
+  "f": 39400,
+  "i": 2248,
+  "t": 41648,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "MURPHY-WEBSTER, Melissa",
+    "",
+    1087
+   ],
+   [
+    "LAITALA, Nina",
+    "The Greens",
+    6121
+   ],
+   [
+    "PARR, Chris",
+    "Liberal",
+    12806
+   ],
+   [
+    "WHALLEY, Bruce",
+    "One Nation Victoria",
+    7128
+   ],
+   [
+    "RANCIE, Rae",
+    "Family First",
+    647
+   ],
+   [
+    "NICOLOSI, Chloe",
+    "Animal Justice Party",
+    646
+   ],
+   [
+    "BROOKS, Colin",
+    "Australian Labor Party",
+    9448
+   ],
+   [
+    "SANYAL, Sagar",
+    "Victorian Socialists",
+    1517
+   ]
+  ],
+  "tcp": [
+   [
+    "PARR, Chris",
+    "Liberal",
+    22076
+   ],
+   [
+    "BROOKS, Colin",
+    "Australian Labor Party",
+    17324
+   ]
+  ]
+ },
+ {
+  "s": "Carrum",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 54535,
+  "f": 46242,
+  "i": 2463,
+  "t": 48705,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "MATHEWS, Joshua",
+    "One Nation Victoria",
+    11411
+   ],
+   [
+    "ABABNEH, Reema",
+    "Victorian Socialists",
+    1131
+   ],
+   [
+    "MOORE, Carolyn",
+    "Animal Justice Party",
+    885
+   ],
+   [
+    "MACKENZIE, Harley",
+    "Legalise Cannabis Victoria",
+    1349
+   ],
+   [
+    "SMITH, Trevor",
+    "Libertarian (formerly Liberal Democrats)",
+    465
+   ],
+   [
+    "KILKENNY, Sonya",
+    "Australian Labor Party",
+    9860
+   ],
+   [
+    "PEGRUM, Zoe",
+    "The Greens",
+    5630
+   ],
+   [
+    "SHELLEY, Jeff",
+    "Liberal",
+    15511
+   ]
+  ],
+  "tcp": [
+   [
+    "KILKENNY, Sonya",
+    "Australian Labor Party",
+    18219
+   ],
+   [
+    "SHELLEY, Jeff",
+    "Liberal",
+    28023
+   ]
+  ]
+ },
+ {
+  "s": "Caulfield",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 51087,
+  "f": 42640,
+  "i": 1621,
+  "t": 44261,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "DOLEJ\u0160\u00cd, Angel",
+    "The Greens",
+    8084
+   ],
+   [
+    "SHROOT, Yaakov Ziv",
+    "",
+    571
+   ],
+   [
+    "ABABNEH, Malak",
+    "Victorian Socialists",
+    1707
+   ],
+   [
+    "STAFRACE, Mikaela",
+    "Australian Labor Party",
+    5881
+   ],
+   [
+    "GILBERT, Genevi\u00e8ve",
+    "Family First",
+    309
+   ],
+   [
+    "SOUTHWICK, David",
+    "Liberal",
+    22589
+   ],
+   [
+    "ABELMAN, Michael",
+    "One Nation Victoria",
+    3499
+   ]
+  ],
+  "tcp": [
+   [
+    "DOLEJ\u0160\u00cd, Angel",
+    "The Greens",
+    14810
+   ],
+   [
+    "SOUTHWICK, David",
+    "Liberal",
+    27830
+   ]
+  ]
+ },
+ {
+  "s": "Clarinda",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 49578,
+  "f": 40382,
+  "i": 2645,
+  "t": 43027,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "ROCHE, Liam",
+    "Libertarian (formerly Liberal Democrats)",
+    755
+   ],
+   [
+    "BOYD-EEDLE, Conor",
+    "The Greens",
+    4622
+   ],
+   [
+    "TAK, Meng Heang",
+    "Australian Labor Party",
+    11819
+   ],
+   [
+    "MESSAGE, Kit",
+    "Victorian Socialists",
+    946
+   ],
+   [
+    "WHITE, Caroline",
+    "",
+    3175
+   ],
+   [
+    "BAIN, Gavin",
+    "One Nation Victoria",
+    5681
+   ],
+   [
+    "PAGANIS, John",
+    "Liberal",
+    13384
+   ]
+  ],
+  "tcp": [
+   [
+    "TAK, Meng Heang",
+    "Australian Labor Party",
+    18233
+   ],
+   [
+    "PAGANIS, John",
+    "Liberal",
+    22149
+   ]
+  ]
+ },
+ {
+  "s": "Cranbourne",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 58761,
+  "f": 48177,
+  "i": 3333,
+  "t": 51510,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "URQUIOLA, Liam",
+    "Legalise Cannabis Victoria",
+    1834
+   ],
+   [
+    "BAIRD, Craig",
+    "Libertarian (formerly Liberal Democrats)",
+    523
+   ],
+   [
+    "MERCER, Annalise",
+    "The Greens",
+    5908
+   ],
+   [
+    "TRIPODI, Gino",
+    "Liberal",
+    14232
+   ],
+   [
+    "RICHARDS, Pauline",
+    "Australian Labor Party",
+    11613
+   ],
+   [
+    "YUNIS, Reem",
+    "Victorian Socialists",
+    1045
+   ],
+   [
+    "HIRST, Andrew",
+    "One Nation Victoria",
+    11803
+   ],
+   [
+    "FOREMAN, Shane",
+    "Family First",
+    1219
+   ]
+  ],
+  "tcp": [
+   [
+    "TRIPODI, Gino",
+    "Liberal",
+    27269
+   ],
+   [
+    "RICHARDS, Pauline",
+    "Australian Labor Party",
+    18644
+   ]
+  ]
+ },
+ {
+  "s": "Croydon",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 55612,
+  "f": 46105,
+  "i": 2472,
+  "t": 48577,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "FARR, Richard",
+    "Australian Labor Party",
+    7304
+   ],
+   [
+    "VANDERWOLF, David",
+    "",
+    1968
+   ],
+   [
+    "SCHWAB, Nathan",
+    "Libertarian (formerly Liberal Democrats)",
+    418
+   ],
+   [
+    "THOMAS, Nofoao",
+    "Family First",
+    1139
+   ],
+   [
+    "WOOLDRIDGE, Toby",
+    "Liberal",
+    18522
+   ],
+   [
+    "GRIMSHAW, Beth",
+    "Victorian Socialists",
+    1362
+   ],
+   [
+    "BRINDLEY, Glenn",
+    "One Nation Victoria",
+    8431
+   ],
+   [
+    "FERNANDO, Lini",
+    "The Greens",
+    6961
+   ]
+  ],
+  "tcp": [
+   [
+    "FARR, Richard",
+    "Australian Labor Party",
+    16611
+   ],
+   [
+    "WOOLDRIDGE, Toby",
+    "Liberal",
+    29494
+   ]
+  ]
+ },
+ {
+  "s": "Dandenong",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 54251,
+  "f": 41201,
+  "i": 4699,
+  "t": 45900,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "BILLINGS, William",
+    "Liberal",
+    10585
+   ],
+   [
+    "McMAHON, Jack",
+    "Victorian Socialists",
+    1229
+   ],
+   [
+    "KHAN, Arshad Ali",
+    "",
+    657
+   ],
+   [
+    "HARVEY, Jacqueline",
+    "Family First",
+    1210
+   ],
+   [
+    "WILLIAMS, Gabrielle",
+    "Australian Labor Party",
+    14174
+   ],
+   [
+    "FORTE, Jordan",
+    "Libertarian (formerly Liberal Democrats)",
+    343
+   ],
+   [
+    "D'ARCY, Catherine",
+    "The Greens",
+    5985
+   ],
+   [
+    "WRIGHT, Glenda",
+    "One Nation Victoria",
+    7018
+   ]
+  ],
+  "tcp": [
+   [
+    "BILLINGS, William",
+    "Liberal",
+    19064
+   ],
+   [
+    "WILLIAMS, Gabrielle",
+    "Australian Labor Party",
+    21646
+   ]
+  ]
+ },
+ {
+  "s": "Eildon",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 51711,
+  "f": 40850,
+  "i": 2149,
+  "t": 42999,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "WARD, Tom",
+    "",
+    2611
+   ],
+   [
+    "MCLEISH, Cindy",
+    "Liberal",
+    14272
+   ],
+   [
+    "BARBER, Tim",
+    "One Nation Victoria",
+    12482
+   ],
+   [
+    "MOSELY, Joshua",
+    "Family First",
+    493
+   ],
+   [
+    "GULPILIL, Talia",
+    "The Greens",
+    5214
+   ],
+   [
+    "LITTLE, Dylan",
+    "Victorian Socialists",
+    724
+   ],
+   [
+    "GIBSON, Kevin",
+    "Australian Labor Party",
+    3906
+   ],
+   [
+    "BOND, Chloe",
+    "Animal Justice Party",
+    1148
+   ]
+  ],
+  "tcp": [
+   [
+    "MCLEISH, Cindy",
+    "Liberal",
+    25030
+   ],
+   [
+    "BARBER, Tim",
+    "One Nation Victoria",
+    15820
+   ]
+  ]
+ },
+ {
+  "s": "Eltham",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 50567,
+  "f": 42981,
+  "i": 1485,
+  "t": 44466,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "RICHES, Maeve",
+    "Victorian Socialists",
+    1649
+   ],
+   [
+    "BYRNES, Paul",
+    "Liberal",
+    16988
+   ],
+   [
+    "BROOKSBY, Louise",
+    "Animal Justice Party",
+    805
+   ],
+   [
+    "MARASEA, Steven",
+    "Libertarian (formerly Liberal Democrats)",
+    261
+   ],
+   [
+    "WARD, Vicki",
+    "Australian Labor Party",
+    9172
+   ],
+   [
+    "WEATHERLEY, Jessie",
+    "One Nation Victoria",
+    6875
+   ],
+   [
+    "BUSBRIDGE, Rachel",
+    "The Greens",
+    7231
+   ]
+  ],
+  "tcp": [
+   [
+    "BYRNES, Paul",
+    "Liberal",
+    25585
+   ],
+   [
+    "BUSBRIDGE, Rachel",
+    "The Greens",
+    17396
+   ]
+  ]
+ },
+ {
+  "s": "Essendon",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 53729,
+  "f": 42879,
+  "i": 2478,
+  "t": 45357,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "BARNES, John",
+    "One Nation Victoria",
+    5093
+   ],
+   [
+    "ADAMS, Ava",
+    "",
+    2162
+   ],
+   [
+    "LE DEUX, Tommy",
+    "Liberal",
+    12872
+   ],
+   [
+    "MOHAMUD, Anab",
+    "",
+    216
+   ],
+   [
+    "THEODOSIS, Kat",
+    "Australian Labor Party",
+    7892
+   ],
+   [
+    "WILLIAMS, James",
+    "The Greens",
+    7200
+   ],
+   [
+    "YILDIZ, Oscar",
+    "",
+    4025
+   ],
+   [
+    "KEDEM, Michal",
+    "Victorian Socialists",
+    3419
+   ]
+  ],
+  "tcp": [
+   [
+    "LE DEUX, Tommy",
+    "Liberal",
+    22501
+   ],
+   [
+    "THEODOSIS, Kat",
+    "Australian Labor Party",
+    20378
+   ]
+  ]
+ },
+ {
+  "s": "Eureka",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 58117,
+  "f": 48969,
+  "i": 3565,
+  "t": 52534,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "ZIVKOVIC, Belinda",
+    "",
+    1222
+   ],
+   [
+    "McCOLL, Sam",
+    "The Greens",
+    7126
+   ],
+   [
+    "SETTLE, Michaela",
+    "Australian Labor Party",
+    8250
+   ],
+   [
+    "RAVEN, Andy",
+    "Victorian Socialists",
+    1141
+   ],
+   [
+    "HARKNESS, Ian Maxwell",
+    "Family First",
+    994
+   ],
+   [
+    "MORRISON, Wendy",
+    "Animal Justice Party",
+    845
+   ],
+   [
+    "BALLINGER, Paul",
+    "One Nation Victoria",
+    14815
+   ],
+   [
+    "MUIR, Emma",
+    "Liberal",
+    13573
+   ],
+   [
+    "VENDITTI-TAYLOR, Steven",
+    "",
+    1003
+   ]
+  ],
+  "tcp": [
+   [
+    "SETTLE, Michaela",
+    "Australian Labor Party",
+    18468
+   ],
+   [
+    "MUIR, Emma",
+    "Liberal",
+    29804
+   ]
+  ]
+ },
+ {
+  "s": "Euroa",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 53147,
+  "f": 43699,
+  "i": 2055,
+  "t": 45754,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "CLEELAND, Annabelle",
+    "The Nationals",
+    19280
+   ],
+   [
+    "TAOUK, Moussa",
+    "Family First",
+    711
+   ],
+   [
+    "REGAN, Alysia",
+    "The Greens",
+    3128
+   ],
+   [
+    "KELLY, Karina",
+    "Animal Justice Party",
+    959
+   ],
+   [
+    "KELLY, Julian",
+    "Australian Labor Party",
+    4165
+   ],
+   [
+    "CAMPBELL, Steve",
+    "One Nation Victoria",
+    14627
+   ],
+   [
+    "LYLE, Zoe",
+    "Victorian Socialists",
+    829
+   ]
+  ],
+  "tcp": [
+   [
+    "CLEELAND, Annabelle",
+    "The Nationals",
+    27084
+   ],
+   [
+    "CAMPBELL, Steve",
+    "One Nation Victoria",
+    15873
+   ]
+  ]
+ },
+ {
+  "s": "Evelyn",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 53163,
+  "f": 46318,
+  "i": 1980,
+  "t": 48298,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "SHERLOCK, Analise",
+    "Australian Labor Party",
+    5820
+   ],
+   [
+    "O'BRIEN, Michelle",
+    "Family First",
+    1271
+   ],
+   [
+    "HENLEY, Andrew",
+    "The Greens",
+    5862
+   ],
+   [
+    "VALLENCE, Bridget",
+    "Liberal",
+    19550
+   ],
+   [
+    "HEALD, Jan",
+    "Animal Justice Party",
+    838
+   ],
+   [
+    "KILLEY, Daniel",
+    "One Nation Victoria",
+    11672
+   ],
+   [
+    "SCANLON, James",
+    "Victorian Socialists",
+    1305
+   ]
+  ],
+  "tcp": [
+   [
+    "HENLEY, Andrew",
+    "The Greens",
+    14118
+   ],
+   [
+    "VALLENCE, Bridget",
+    "Liberal",
+    32200
+   ]
+  ]
+ },
+ {
+  "s": "Footscray",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 51960,
+  "f": 38221,
+  "i": 4100,
+  "t": 42321,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "DINH, Hai",
+    "",
+    707
+   ],
+   [
+    "PEREYRA, Elena",
+    "The Greens",
+    9228
+   ],
+   [
+    "NGUYEN, Minh Quan",
+    "The West Party",
+    619
+   ],
+   [
+    "FELATE, Andualem",
+    "The Republican",
+    86
+   ],
+   [
+    "HESS, Kristina",
+    "I'm Voting to Avoid the Fine",
+    178
+   ],
+   [
+    "LOPEZ, Alexander",
+    "One Nation Victoria",
+    3418
+   ],
+   [
+    "LEWIS, Daniel",
+    "Free Palestine",
+    130
+   ],
+   [
+    "IBRAHIM, Marcus",
+    "",
+    72
+   ],
+   [
+    "FLORES, Ana",
+    "Family First",
+    326
+   ],
+   [
+    "HALL, Katie",
+    "Australian Labor Party",
+    8397
+   ],
+   [
+    "MARSH, Jess",
+    "",
+    2022
+   ],
+   [
+    "CALDER, Daryle",
+    "Climate Action Now",
+    69
+   ],
+   [
+    "CUMMING, Catherine",
+    "",
+    333
+   ],
+   [
+    "CHANG, Tim",
+    "Liberal",
+    7251
+   ],
+   [
+    "DUFF, Jasmine",
+    "Victorian Socialists",
+    5385
+   ]
+  ],
+  "tcp": [
+   [
+    "PEREYRA, Elena",
+    "The Greens",
+    22777
+   ],
+   [
+    "HALL, Katie",
+    "Australian Labor Party",
+    14745
+   ]
+  ]
+ },
+ {
+  "s": "Frankston",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 51237,
+  "f": 41602,
+  "i": 3060,
+  "t": 44662,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "KNIPE, Jeff",
+    "Legalise Cannabis Victoria",
+    1720
+   ],
+   [
+    "KELSALL, Henry",
+    "",
+    272
+   ],
+   [
+    "BARRY, Nicola",
+    "",
+    173
+   ],
+   [
+    "NICHOLES, Peter",
+    "Family First",
+    641
+   ],
+   [
+    "EDBROOKE, Paul",
+    "Australian Labor Party",
+    8026
+   ],
+   [
+    "ABRAHAM, Chrysten",
+    "",
+    861
+   ],
+   [
+    "AMBRY, Bree",
+    "Liberal",
+    12799
+   ],
+   [
+    "STAFFORD, Paul",
+    "One Nation Victoria",
+    8723
+   ],
+   [
+    "HARMAN, Julie",
+    "Animal Justice Party",
+    799
+   ],
+   [
+    "GOULAS, Katie",
+    "The Greens",
+    6341
+   ],
+   [
+    "CHEESEMAN, Andrew",
+    "Victorian Socialists",
+    1247
+   ]
+  ],
+  "tcp": [
+   [
+    "EDBROOKE, Paul",
+    "Australian Labor Party",
+    17492
+   ],
+   [
+    "AMBRY, Bree",
+    "Liberal",
+    24110
+   ]
+  ]
+ },
+ {
+  "s": "Geelong",
+  "u": "Saturday, 5 December 2026 16:45:05",
+  "e": 53903,
+  "f": 44721,
+  "i": 2246,
+  "t": 46967,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "FLYNN, Emilie",
+    "The Greens",
+    9441
+   ],
+   [
+    "POBJOY, Andy",
+    "Liberal",
+    14749
+   ],
+   [
+    "BENGTSSON, Maria",
+    "Family First",
+    770
+   ],
+   [
+    "MACPHERSON, Pippa",
+    "Animal Justice Party",
+    729
+   ],
+   [
+    "DE LORENZO, John",
+    "One Nation Victoria",
+    8904
+   ],
+   [
+    "GRULL, Brenden",
+    "Socialist Alliance",
+    468
+   ],
+   [
+    "COUZENS, Christine",
+    "Australian Labor Party",
+    8628
+   ],
+   [
+    "VANDERPOL, Bree",
+    "Victorian Socialists",
+    1032
+   ]
+  ],
+  "tcp": [
+   [
+    "POBJOY, Andy",
+    "Liberal",
+    25234
+   ],
+   [
+    "COUZENS, Christine",
+    "Australian Labor Party",
+    18686
+   ]
+  ]
+ },
+ {
+  "s": "Gippsland East",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 51687,
+  "f": 43863,
+  "i": 2236,
+  "t": 46099,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "ESPESETH, Amy",
+    "Victorian Socialists",
+    1316
+   ],
+   [
+    "STEPHENS, Sonny",
+    "Australian Labor Party",
+    3471
+   ],
+   [
+    "MUNRO, Ash",
+    "The Greens",
+    4085
+   ],
+   [
+    "RENDELL, Gemma",
+    "The Nationals",
+    17176
+   ],
+   [
+    "WATERS, Alison",
+    "Family First",
+    594
+   ],
+   [
+    "GOODMAN, Steve",
+    "One Nation Victoria",
+    16101
+   ],
+   [
+    "MUIR, Ricky",
+    "Shooters, Fishers and Farmers Party Victoria",
+    1120
+   ]
+  ],
+  "tcp": [
+   [
+    "RENDELL, Gemma",
+    "The Nationals",
+    25973
+   ],
+   [
+    "GOODMAN, Steve",
+    "One Nation Victoria",
+    17890
+   ]
+  ]
+ },
+ {
+  "s": "Gippsland South",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 50953,
+  "f": 39293,
+  "i": 2300,
+  "t": 41593,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "BARRY-MACAULAY, Amy",
+    "Australian Labor Party",
+    4193
+   ],
+   [
+    "McAULIFFE, Jessica",
+    "Animal Justice Party",
+    819
+   ],
+   [
+    "O'BRIEN, Danny",
+    "The Nationals",
+    15720
+   ],
+   [
+    "SCHUHMANN, Phillip",
+    "",
+    416
+   ],
+   [
+    "EVANS, Zave",
+    "The Greens",
+    4011
+   ],
+   [
+    "McGENNISKEN, Lachie",
+    "Victorian Socialists",
+    624
+   ],
+   [
+    "WILKIE, Bianca",
+    "One Nation Victoria",
+    13510
+   ]
+  ],
+  "tcp": [
+   [
+    "O'BRIEN, Danny",
+    "The Nationals",
+    24359
+   ],
+   [
+    "WILKIE, Bianca",
+    "One Nation Victoria",
+    14567
+   ]
+  ]
+ },
+ {
+  "s": "Glen Waverley",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 50821,
+  "f": 42755,
+  "i": 1725,
+  "t": 44480,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "SUN, Jacky",
+    "Liberal",
+    21008
+   ],
+   [
+    "WHITE, Toyo",
+    "The Greens",
+    5368
+   ],
+   [
+    "NADARAJAH, Segar",
+    "Labour DLP",
+    471
+   ],
+   [
+    "COX, Brad",
+    "One Nation Victoria",
+    4266
+   ],
+   [
+    "DOBIE, Anna",
+    "Family First",
+    824
+   ],
+   [
+    "SIOW, Nicholas",
+    "Victorian Socialists",
+    1051
+   ],
+   [
+    "MULLAHY, John",
+    "Australian Labor Party",
+    9767
+   ]
+  ],
+  "tcp": [
+   [
+    "SUN, Jacky",
+    "Liberal",
+    27139
+   ],
+   [
+    "MULLAHY, John",
+    "Australian Labor Party",
+    15608
+   ]
+  ]
+ },
+ {
+  "s": "Greenvale",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 55541,
+  "f": 41065,
+  "i": 4276,
+  "t": 45341,
+  "dec": false,
+  "rm": true,
+  "fp": [
+   [
+    "SAID, Hassan",
+    "",
+    2476
+   ],
+   [
+    "SMELOV, Kirill",
+    "Victorian Socialists",
+    1977
+   ],
+   [
+    "MCGINNESS, Declan",
+    "The Greens",
+    4330
+   ],
+   [
+    "MOORE, Chris",
+    "One Nation Victoria",
+    9570
+   ],
+   [
+    "ZOUGHAIB, Yehya",
+    "",
+    581
+   ],
+   [
+    "YOHANNA, Mazen",
+    "Citizens Party",
+    964
+   ],
+   [
+    "TITHERIDGE, Michael",
+    "Family First",
+    742
+   ],
+   [
+    "FURINA, Rosanna",
+    "Animal Justice Party",
+    458
+   ],
+   [
+    "OVEREND, Jim",
+    "Liberal",
+    10302
+   ],
+   [
+    "WALTERS, Iwan",
+    "Australian Labor Party",
+    9665
+   ]
+  ],
+  "tcp": []
+ },
+ {
+  "s": "Hastings",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 50849,
+  "f": 43942,
+  "i": 2262,
+  "t": 46204,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "COULSON, Chloe",
+    "Animal Justice Party",
+    1425
+   ],
+   [
+    "DENMAN, Michael",
+    "Victorian Socialists",
+    968
+   ],
+   [
+    "WILLOUGHBY, Isaac",
+    "The Greens",
+    5110
+   ],
+   [
+    "MERCURIO, Paul",
+    "Australian Labor Party",
+    7825
+   ],
+   [
+    "SCHIEFLER, Frank",
+    "Liberal",
+    15225
+   ],
+   [
+    "SMART, Jason",
+    "",
+    396
+   ],
+   [
+    "ANGELICO, Peter",
+    "One Nation Victoria",
+    12993
+   ]
+  ],
+  "tcp": [
+   [
+    "MERCURIO, Paul",
+    "Australian Labor Party",
+    14710
+   ],
+   [
+    "SCHIEFLER, Frank",
+    "Liberal",
+    29232
+   ]
+  ]
+ },
+ {
+  "s": "Hawthorn",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 51920,
+  "f": 41430,
+  "i": 1080,
+  "t": 42510,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "CROSBY, Clive",
+    "Australian Labor Party",
+    3040
+   ],
+   [
+    "ROCHA, Kylie",
+    "The Greens",
+    4246
+   ],
+   [
+    "IBUKI, Shima",
+    "",
+    10234
+   ],
+   [
+    "PRIBILOVICS, Paul",
+    "One Nation Victoria",
+    2249
+   ],
+   [
+    "NICOLL, Adam",
+    "Family First",
+    302
+   ],
+   [
+    "McENEARNEY, Tess",
+    "Victorian Socialists",
+    1238
+   ],
+   [
+    "PESUTTO, John",
+    "Liberal",
+    20121
+   ]
+  ],
+  "tcp": [
+   [
+    "IBUKI, Shima",
+    "",
+    17812
+   ],
+   [
+    "PESUTTO, John",
+    "Liberal",
+    23618
+   ]
+  ]
+ },
+ {
+  "s": "Ivanhoe",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 50245,
+  "f": 42062,
+  "i": 2593,
+  "t": 44655,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "KENNEDY, Michelle",
+    "",
+    2361
+   ],
+   [
+    "MILNE, Ben",
+    "Victorian Socialists",
+    2478
+   ],
+   [
+    "CARBINES, Anthony",
+    "Australian Labor Party",
+    8932
+   ],
+   [
+    "LOPEZ RIOS, Oscar",
+    "Liberal",
+    15179
+   ],
+   [
+    "HUTCHINSON, Wayne",
+    "One Nation Victoria",
+    4376
+   ],
+   [
+    "CASONATO, Ren",
+    "Family First",
+    468
+   ],
+   [
+    "CRAWLEY, Nina",
+    "The Greens",
+    8040
+   ],
+   [
+    "BERGMAN, Dora",
+    "",
+    228
+   ]
+  ],
+  "tcp": []
+ },
+ {
+  "s": "Kalkallo",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 70361,
+  "f": 53800,
+  "i": 4471,
+  "t": 58271,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "SPENCE, Ros",
+    "Australian Labor Party",
+    11494
+   ],
+   [
+    "DADISHO, Eddie",
+    "Liberal",
+    17563
+   ],
+   [
+    "DOBSON, Jeanette",
+    "Family First",
+    1441
+   ],
+   [
+    "LYNCH, Matthew",
+    "Animal Justice Party",
+    739
+   ],
+   [
+    "STEANS, Troy",
+    "One Nation Victoria",
+    13071
+   ],
+   [
+    "TIWARI, Payal",
+    "The Greens",
+    5642
+   ],
+   [
+    "ISLAM, Rebeca",
+    "",
+    1508
+   ],
+   [
+    "MILLETT, Courtney",
+    "Victorian Socialists",
+    2342
+   ]
+  ],
+  "tcp": [
+   [
+    "SPENCE, Ros",
+    "Australian Labor Party",
+    21452
+   ],
+   [
+    "DADISHO, Eddie",
+    "Liberal",
+    32348
+   ]
+  ]
+ },
+ {
+  "s": "Kew",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 51115,
+  "f": 43666,
+  "i": 2065,
+  "t": 45731,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "LIANG, Man",
+    "",
+    267
+   ],
+   [
+    "TORNEY, Sophie",
+    "",
+    9358
+   ],
+   [
+    "CARTER, Jackie",
+    "The Greens",
+    3344
+   ],
+   [
+    "SUN, David",
+    "Australian Labor Party",
+    2784
+   ],
+   [
+    "LAIRD, David",
+    "One Nation Victoria",
+    2396
+   ],
+   [
+    "LINCOLNE, Samantha",
+    "Victorian Socialists",
+    916
+   ],
+   [
+    "WILSON, Jess",
+    "Liberal",
+    23903
+   ],
+   [
+    "SEELEY, Ann",
+    "Family First",
+    317
+   ],
+   [
+    "HALES, Juliet",
+    "Animal Justice Party",
+    308
+   ],
+   [
+    "DAVIS, Finlay",
+    "",
+    73
+   ]
+  ],
+  "tcp": [
+   [
+    "TORNEY, Sophie",
+    "",
+    15803
+   ],
+   [
+    "WILSON, Jess",
+    "Liberal",
+    27863
+   ]
+  ]
+ },
+ {
+  "s": "Kororoit",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 61816,
+  "f": 46751,
+  "i": 4222,
+  "t": 50973,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "SOUTHERN, Donna",
+    "The West Party",
+    1232
+   ],
+   [
+    "PATTERSON, Nick",
+    "Family First",
+    1709
+   ],
+   [
+    "MCDONALD, Joyce",
+    "The Greens",
+    4912
+   ],
+   [
+    "PIDI, Divya",
+    "The Republican",
+    423
+   ],
+   [
+    "HASSAN, Rayan",
+    "Victorian Socialists",
+    2413
+   ],
+   [
+    "CHAKOMA, Jack",
+    "Liberal",
+    12850
+   ],
+   [
+    "GRIGOROVITCH, Luba",
+    "Australian Labor Party",
+    12344
+   ],
+   [
+    "MELNIKOV, Seva",
+    "One Nation Victoria",
+    9977
+   ],
+   [
+    "KANDPAL, Vasundhara",
+    "Animal Justice Party",
+    891
+   ]
+  ],
+  "tcp": [
+   [
+    "CHAKOMA, Jack",
+    "Liberal",
+    26292
+   ],
+   [
+    "GRIGOROVITCH, Luba",
+    "Australian Labor Party",
+    20442
+   ]
+  ]
+ },
+ {
+  "s": "Lara",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 51659,
+  "f": 41955,
+  "i": 3096,
+  "t": 45051,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "HATHWAY, Sarah",
+    "Socialist Alliance",
+    1233
+   ],
+   [
+    "LONG, Samantha",
+    "Animal Justice Party",
+    921
+   ],
+   [
+    "UWIZEYIMANA, Tina",
+    "Family First",
+    976
+   ],
+   [
+    "SLATER, Theresa",
+    "The Greens",
+    5232
+   ],
+   [
+    "SPYROS, Steven",
+    "One Nation Victoria",
+    13054
+   ],
+   [
+    "RANDALL, Oliver",
+    "Victorian Socialists",
+    710
+   ],
+   [
+    "GEORGE, Ella",
+    "Australian Labor Party",
+    11150
+   ],
+   [
+    "BEDDOE, Tim",
+    "Liberal",
+    8679
+   ]
+  ],
+  "tcp": [
+   [
+    "SPYROS, Steven",
+    "One Nation Victoria",
+    22361
+   ],
+   [
+    "GEORGE, Ella",
+    "Australian Labor Party",
+    19599
+   ]
+  ]
+ },
+ {
+  "s": "Laverton",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 56046,
+  "f": 41250,
+  "i": 3620,
+  "t": 44870,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "NGUYEN, Lucy",
+    "The Greens",
+    7710
+   ],
+   [
+    "MENDELSOHN, Emma",
+    "The West Party",
+    684
+   ],
+   [
+    "PAREDES, Rufo",
+    "One Nation Victoria",
+    6090
+   ],
+   [
+    "GARCIA, Jo",
+    "Family First",
+    966
+   ],
+   [
+    "CONNOLLY, Sarah",
+    "Australian Labor Party",
+    11458
+   ],
+   [
+    "MANSOURI JAJAEE, Shohre",
+    "Animal Justice Party",
+    466
+   ],
+   [
+    "CHITTEDI, Suchithra",
+    "The Republican",
+    277
+   ],
+   [
+    "NOUNE, Ghada",
+    "Liberal",
+    10788
+   ],
+   [
+    "RUDD, Van Thanh",
+    "Victorian Socialists",
+    2811
+   ]
+  ],
+  "tcp": [
+   [
+    "CONNOLLY, Sarah",
+    "Australian Labor Party",
+    21130
+   ],
+   [
+    "NOUNE, Ghada",
+    "Liberal",
+    18214
+   ]
+  ]
+ },
+ {
+  "s": "Lowan",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 51035,
+  "f": 42873,
+  "i": 2931,
+  "t": 45804,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "BUTLER, Kieran",
+    "",
+    826
+   ],
+   [
+    "HYSLOP, Karen",
+    "Australian Democrats",
+    758
+   ],
+   [
+    "KEALY, Emma",
+    "The Nationals",
+    18384
+   ],
+   [
+    "PAVLOVICH, Sue",
+    "Australian Labor Party",
+    3521
+   ],
+   [
+    "ELMES, Lee-Ann",
+    "Family First",
+    976
+   ],
+   [
+    "PARTRIDGE, Andrew",
+    "One Nation Victoria",
+    14405
+   ],
+   [
+    "DOWNEY, Jos",
+    "Victorian Socialists",
+    507
+   ],
+   [
+    "MORAN, Jeff",
+    "The Greens",
+    3496
+   ]
+  ],
+  "tcp": [
+   [
+    "KEALY, Emma",
+    "The Nationals",
+    26361
+   ],
+   [
+    "PARTRIDGE, Andrew",
+    "One Nation Victoria",
+    16510
+   ]
+  ]
+ },
+ {
+  "s": "Macedon",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 51446,
+  "f": 41397,
+  "i": 1960,
+  "t": 43357,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "BONANNO, Dom",
+    "",
+    1036
+   ],
+   [
+    "DEATH, Annette",
+    "Australian Labor Party",
+    6638
+   ],
+   [
+    "WILSON, Catherine",
+    "Victorian Socialists",
+    1248
+   ],
+   [
+    "MCRAE MCLEOD, Marley",
+    "The Greens",
+    6004
+   ],
+   [
+    "SETON, Michael",
+    "",
+    1181
+   ],
+   [
+    "MAYNE, Bernadette",
+    "Family First",
+    447
+   ],
+   [
+    "KORINFSKY, Natalie",
+    "Animal Justice Party",
+    2091
+   ],
+   [
+    "KENDALL, Kate",
+    "Liberal",
+    13908
+   ],
+   [
+    "PAROLIN, Damien",
+    "One Nation Victoria",
+    8844
+   ]
+  ],
+  "tcp": [
+   [
+    "DEATH, Annette",
+    "Australian Labor Party",
+    16620
+   ],
+   [
+    "KENDALL, Kate",
+    "Liberal",
+    24777
+   ]
+  ]
+ },
+ {
+  "s": "Malvern",
+  "u": "Saturday, 5 December 2026 16:45:07",
+  "e": 49058,
+  "f": 42548,
+  "i": 1299,
+  "t": 43847,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "SEGAL, David",
+    "Libertarian (formerly Liberal Democrats)",
+    443
+   ],
+   [
+    "MARTIN, Peter",
+    "Australian Labor Party",
+    3945
+   ],
+   [
+    "BODE, Edward",
+    "One Nation Victoria",
+    2752
+   ],
+   [
+    "LEONARD, Gavin",
+    "Victorian Socialists",
+    1125
+   ],
+   [
+    "KATSIKIS, Georgia",
+    "The Greens",
+    6144
+   ],
+   [
+    "ZIGOURAS, Christina",
+    "",
+    2502
+   ],
+   [
+    "HAMER, Amelia",
+    "Liberal",
+    25637
+   ]
+  ],
+  "tcp": [
+   [
+    "KATSIKIS, Georgia",
+    "The Greens",
+    12875
+   ],
+   [
+    "HAMER, Amelia",
+    "Liberal",
+    29673
+   ]
+  ]
+ },
+ {
+  "s": "Melbourne",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 57336,
+  "f": 41192,
+  "i": 1830,
+  "t": 43022,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "TUCKFIELD, Rowan",
+    "",
+    452
+   ],
+   [
+    "SANDELL, Ellen",
+    "The Greens",
+    15565
+   ],
+   [
+    "MCCATHIE, Rob",
+    "Libertarian (formerly Liberal Democrats)",
+    302
+   ],
+   [
+    "GRIFFITHS, Davydd",
+    "Australian Labor Party",
+    6871
+   ],
+   [
+    "YUSUF, Mohamed",
+    "",
+    521
+   ],
+   [
+    "JONES, Naomi",
+    "Animal Justice Party",
+    681
+   ],
+   [
+    "CAMILLO, Rafael",
+    "Liberal",
+    9089
+   ],
+   [
+    "VAN DEN LAMB, Jordan",
+    "Victorian Socialists",
+    4903
+   ],
+   [
+    "COURTIS, Phillip",
+    "One Nation Victoria",
+    2808
+   ]
+  ],
+  "tcp": [
+   [
+    "SANDELL, Ellen",
+    "The Greens",
+    27890
+   ],
+   [
+    "CAMILLO, Rafael",
+    "Liberal",
+    13302
+   ]
+  ]
+ },
+ {
+  "s": "Melton",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 60210,
+  "f": 43651,
+  "i": 4530,
+  "t": 48181,
+  "dec": false,
+  "rm": true,
+  "fp": [
+   [
+    "LEGRO, Hayden",
+    "The West Party",
+    1401
+   ],
+   [
+    "KELLY, Daire",
+    "Victorian Socialists",
+    934
+   ],
+   [
+    "FARUQ, M.D. Omor",
+    "",
+    538
+   ],
+   [
+    "LEVCHENKOVA, Veronika",
+    "The Greens",
+    4879
+   ],
+   [
+    "ADIN-JAMES, Fiona",
+    "Animal Justice Party",
+    610
+   ],
+   [
+    "BINGHAM, Jarrod",
+    "Liberal",
+    11701
+   ],
+   [
+    "WEST, Marlene",
+    "Family First",
+    905
+   ],
+   [
+    "BORG, Broden",
+    "Australian Labor Party",
+    8730
+   ],
+   [
+    "PERERA, Jason Spencer",
+    "",
+    136
+   ],
+   [
+    "FRASER, Jason",
+    "",
+    562
+   ],
+   [
+    "KATSELIS, Matthew",
+    "One Nation Victoria",
+    13255
+   ]
+  ],
+  "tcp": []
+ },
+ {
+  "s": "Mildura",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 48557,
+  "f": 39250,
+  "i": 2317,
+  "t": 41567,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "NTAHOMVUKIYE, Joselyne",
+    "Family First",
+    773
+   ],
+   [
+    "COOPER, Guy",
+    "One Nation Victoria",
+    15279
+   ],
+   [
+    "NAYEF, Renee",
+    "Victorian Socialists",
+    390
+   ],
+   [
+    "BENHAM, Jade",
+    "The Nationals",
+    16989
+   ],
+   [
+    "FRIES, Vanessa",
+    "Animal Justice Party",
+    508
+   ],
+   [
+    "ZIGOURAS, Stella",
+    "Australian Labor Party",
+    2441
+   ],
+   [
+    "CLEMENTS, Katie",
+    "The Greens",
+    2870
+   ]
+  ],
+  "tcp": [
+   [
+    "COOPER, Guy",
+    "One Nation Victoria",
+    16827
+   ],
+   [
+    "BENHAM, Jade",
+    "The Nationals",
+    21961
+   ]
+  ]
+ },
+ {
+  "s": "Mill Park",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 48297,
+  "f": 37373,
+  "i": 3275,
+  "t": 40648,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "NEALY, Elizabeth",
+    "Australian Labor Party",
+    8725
+   ],
+   [
+    "DRYSDALE, Joel",
+    "Liberal",
+    11187
+   ],
+   [
+    "VAN DER END, Kath",
+    "Family First",
+    967
+   ],
+   [
+    "ZACHARIAS, Binoy",
+    "The Greens",
+    4047
+   ],
+   [
+    "McLINDON, Aidan",
+    "",
+    283
+   ],
+   [
+    "LAMBOURN, Jesse",
+    "Victorian Socialists",
+    1393
+   ],
+   [
+    "TSOUTSOULIS, Arthur",
+    "One Nation Victoria",
+    10112
+   ],
+   [
+    "LEVENS, Eve",
+    "Animal Justice Party",
+    659
+   ]
+  ],
+  "tcp": [
+   [
+    "NEALY, Elizabeth",
+    "Australian Labor Party",
+    14673
+   ],
+   [
+    "DRYSDALE, Joel",
+    "Liberal",
+    21828
+   ]
+  ]
+ },
+ {
+  "s": "Monbulk",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 50003,
+  "f": 43555,
+  "i": 1739,
+  "t": 45294,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "FITZMAURICE, Clare",
+    "Liberal",
+    12851
+   ],
+   [
+    "MANNERS, Craig",
+    "Family First",
+    876
+   ],
+   [
+    "DE MARTINO, Daniela",
+    "Australian Labor Party",
+    8813
+   ],
+   [
+    "DOWELL, Adrian",
+    "One Nation Victoria",
+    9495
+   ],
+   [
+    "BLAIR, Merran",
+    "The Greens",
+    8312
+   ],
+   [
+    "WORMALD, Alyssa",
+    "Animal Justice Party",
+    1252
+   ],
+   [
+    "BRIGGS, Noah",
+    "Victorian Socialists",
+    1956
+   ]
+  ],
+  "tcp": [
+   [
+    "FITZMAURICE, Clare",
+    "Liberal",
+    23850
+   ],
+   [
+    "DE MARTINO, Daniela",
+    "Australian Labor Party",
+    19241
+   ]
+  ]
+ },
+ {
+  "s": "Mordialloc",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 54102,
+  "f": 47129,
+  "i": 2079,
+  "t": 49208,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "O'HALLORAN, Paul",
+    "Liberal",
+    20324
+   ],
+   [
+    "HOSSAIN, Mahee",
+    "Victorian Socialists",
+    1502
+   ],
+   [
+    "POTUCEK, Lily",
+    "Family First",
+    667
+   ],
+   [
+    "VERSTEEGEN, Rachel",
+    "Libertarian (formerly Liberal Democrats)",
+    364
+   ],
+   [
+    "TICEHURST, Nadia",
+    "One Nation Victoria",
+    6557
+   ],
+   [
+    "BRESKIN, Alex",
+    "The Greens",
+    6811
+   ],
+   [
+    "RICHARDSON, Tim",
+    "Australian Labor Party",
+    9891
+   ],
+   [
+    "THOMPSON, Renee",
+    "Legalise Cannabis Victoria",
+    1013
+   ]
+  ],
+  "tcp": [
+   [
+    "O'HALLORAN, Paul",
+    "Liberal",
+    29156
+   ],
+   [
+    "RICHARDSON, Tim",
+    "Australian Labor Party",
+    17973
+   ]
+  ]
+ },
+ {
+  "s": "Mornington",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 50151,
+  "f": 43188,
+  "i": 2573,
+  "t": 45761,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "BROWNLIE, Gene",
+    "Victorian Socialists",
+    752
+   ],
+   [
+    "MACDONALD, Kerry",
+    "Australian Labor Party",
+    4489
+   ],
+   [
+    "CREWTHER, Chris",
+    "Liberal",
+    22481
+   ],
+   [
+    "BEARDS, Ashli",
+    "One Nation Victoria",
+    6841
+   ],
+   [
+    "TITCHER, Kai",
+    "The Greens",
+    4571
+   ],
+   [
+    "GOFFIN, Melissa",
+    "",
+    3137
+   ],
+   [
+    "MAHER, Adrian",
+    "",
+    917
+   ]
+  ],
+  "tcp": [
+   [
+    "CREWTHER, Chris",
+    "Liberal",
+    31066
+   ],
+   [
+    "GOFFIN, Melissa",
+    "",
+    12122
+   ]
+  ]
+ },
+ {
+  "s": "Morwell",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 55328,
+  "f": 46338,
+  "i": 2674,
+  "t": 49012,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "CLARKE, Brendan",
+    "Family First",
+    1631
+   ],
+   [
+    "LUND, Tracie",
+    "Australian Labor Party",
+    6641
+   ],
+   [
+    "HINE, Rochelle",
+    "The Greens",
+    4282
+   ],
+   [
+    "McPHEE, Ross",
+    "Labour DLP",
+    385
+   ],
+   [
+    "CAMERON, Martin",
+    "The Nationals",
+    13707
+   ],
+   [
+    "ACREMAN, Natalie",
+    "Victorian Socialists",
+    1013
+   ],
+   [
+    "MURPHY, Casey",
+    "One Nation Victoria",
+    18679
+   ]
+  ],
+  "tcp": [
+   [
+    "CAMERON, Martin",
+    "The Nationals",
+    25534
+   ],
+   [
+    "MURPHY, Casey",
+    "One Nation Victoria",
+    20804
+   ]
+  ]
+ },
+ {
+  "s": "Mulgrave",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 48090,
+  "f": 38762,
+  "i": 2899,
+  "t": 41661,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "REBBECHI, Cody",
+    "One Nation Victoria",
+    5648
+   ],
+   [
+    "SCHOFIELD, Paul J",
+    "The Greens",
+    4248
+   ],
+   [
+    "TRAN, Charles",
+    "Liberal",
+    13250
+   ],
+   [
+    "FOSTER, Eden",
+    "Australian Labor Party",
+    10878
+   ],
+   [
+    "THEODOSSOPOULOU, Fotini",
+    "Libertarian (formerly Liberal Democrats)",
+    430
+   ],
+   [
+    "DOBRZYNSKI, Stewart",
+    "Family First",
+    654
+   ],
+   [
+    "COOK, Ian",
+    "",
+    2733
+   ],
+   [
+    "BUCHANAN, Connor",
+    "Victorian Socialists",
+    921
+   ]
+  ],
+  "tcp": [
+   [
+    "TRAN, Charles",
+    "Liberal",
+    6412
+   ],
+   [
+    "FOSTER, Eden",
+    "Australian Labor Party",
+    5134
+   ]
+  ]
+ },
+ {
+  "s": "Murray Plains",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 48371,
+  "f": 40718,
+  "i": 2077,
+  "t": 42795,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "COLLARD, Peita",
+    "Animal Justice Party",
+    920
+   ],
+   [
+    "HOSKING, Brett",
+    "The Nationals",
+    15736
+   ],
+   [
+    "MCDONALD, Ewan",
+    "Family First",
+    858
+   ],
+   [
+    "SMITH, Garner",
+    "One Nation Victoria",
+    17988
+   ],
+   [
+    "GRUNDY, Christine",
+    "Australian Labor Party",
+    2540
+   ],
+   [
+    "SANIF, Asyiqin",
+    "Victorian Socialists",
+    391
+   ],
+   [
+    "COOK, Zoe",
+    "The Greens",
+    2285
+   ]
+  ],
+  "tcp": [
+   [
+    "HOSKING, Brett",
+    "The Nationals",
+    21219
+   ],
+   [
+    "SMITH, Garner",
+    "One Nation Victoria",
+    19469
+   ]
+  ]
+ },
+ {
+  "s": "Narracan",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 55254,
+  "f": 49029,
+  "i": 1180,
+  "t": 50209,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "DETHLEFS, Geoff",
+    "Family First",
+    1534
+   ],
+   [
+    "FARNHAM, Wayne",
+    "Liberal",
+    17486
+   ],
+   [
+    "WEAVER, Alyssa",
+    "The Greens",
+    4946
+   ],
+   [
+    "PAGE, Moss",
+    "Victorian Socialists",
+    1179
+   ],
+   [
+    "LUCAS, Ben",
+    "One Nation Victoria",
+    19146
+   ],
+   [
+    "LANGLEY, Jannette",
+    "Australian Labor Party",
+    4738
+   ]
+  ],
+  "tcp": [
+   [
+    "FARNHAM, Wayne",
+    "Liberal",
+    17819
+   ],
+   [
+    "LUCAS, Ben",
+    "One Nation Victoria",
+    15385
+   ]
+  ]
+ },
+ {
+  "s": "Narre Warren North",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 53493,
+  "f": 42344,
+  "i": 2768,
+  "t": 45112,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "NATHANIELSZ, Shemane",
+    "Liberal",
+    12635
+   ],
+   [
+    "CRUTCHFIELD, Sebastian",
+    "One Nation Victoria",
+    10010
+   ],
+   [
+    "UTOYO, Joshua",
+    "Libertarian (formerly Liberal Democrats)",
+    349
+   ],
+   [
+    "EMMANUEL, Cristina",
+    "Family First",
+    1052
+   ],
+   [
+    "LEAHY, Martin",
+    "Legalise Cannabis Victoria",
+    1035
+   ],
+   [
+    "WILSON, Belinda",
+    "Australian Labor Party",
+    10756
+   ],
+   [
+    "PERRY, Hayley",
+    "The Greens",
+    5616
+   ],
+   [
+    "McCRACKEN, Lachlan",
+    "Victorian Socialists",
+    891
+   ]
+  ],
+  "tcp": [
+   [
+    "NATHANIELSZ, Shemane",
+    "Liberal",
+    23926
+   ],
+   [
+    "WILSON, Belinda",
+    "Australian Labor Party",
+    17252
+   ]
+  ]
+ },
+ {
+  "s": "Narre Warren South",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 57195,
+  "f": 45290,
+  "i": 3394,
+  "t": 48684,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "McCRACKEN, Bailey",
+    "Victorian Socialists",
+    1097
+   ],
+   [
+    "CURRIE, Alan",
+    "Family First",
+    1240
+   ],
+   [
+    "HAMMOND, Trevor",
+    "One Nation Victoria",
+    10083
+   ],
+   [
+    "DENKER, Lydia",
+    "Libertarian (formerly Liberal Democrats)",
+    490
+   ],
+   [
+    "WATSON, Scott",
+    "",
+    1687
+   ],
+   [
+    "NAMBU, Jill",
+    "The Greens",
+    6351
+   ],
+   [
+    "KOOMEN, Stefan",
+    "Australian Labor Party",
+    12390
+   ],
+   [
+    "PETERSON, Norliah",
+    "Liberal",
+    11952
+   ]
+  ],
+  "tcp": [
+   [
+    "KOOMEN, Stefan",
+    "Australian Labor Party",
+    21015
+   ],
+   [
+    "PETERSON, Norliah",
+    "Liberal",
+    23479
+   ]
+  ]
+ },
+ {
+  "s": "Nepean",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 51871,
+  "f": 42789,
+  "i": 2687,
+  "t": 45476,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "HEALY, Sianan",
+    "The Greens",
+    5902
+   ],
+   [
+    "SNOWBALL, Surbhi",
+    "Australian Labor Party",
+    3984
+   ],
+   [
+    "CHAMPION, Tamara",
+    "Animal Justice Party",
+    719
+   ],
+   [
+    "HERCUS, Darren",
+    "One Nation Victoria",
+    8398
+   ],
+   [
+    "ROBBINS, Kim",
+    "",
+    3171
+   ],
+   [
+    "TOSCANO, Joseph",
+    "",
+    142
+   ],
+   [
+    "WILLCOCKS, Seth",
+    "Victorian Socialists",
+    486
+   ],
+   [
+    "MARSH, Anthony",
+    "Liberal",
+    19539
+   ],
+   [
+    "BROWN, Mike",
+    "Family First",
+    448
+   ]
+  ],
+  "tcp": [
+   [
+    "HEALY, Sianan",
+    "The Greens",
+    13990
+   ],
+   [
+    "MARSH, Anthony",
+    "Liberal",
+    28795
+   ]
+  ]
+ },
+ {
+  "s": "Niddrie",
+  "u": "Saturday, 5 December 2026 16:45:09",
+  "e": 52610,
+  "f": 39829,
+  "i": 3320,
+  "t": 43149,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "SFAMENI, Sam",
+    "",
+    387
+   ],
+   [
+    "CARROLL, Ben",
+    "Australian Labor Party",
+    8982
+   ],
+   [
+    "THEODOROU, George",
+    "Family First",
+    585
+   ],
+   [
+    "BYRNE, Samantha",
+    "Liberal",
+    15419
+   ],
+   [
+    "METE, Domenic",
+    "Labour DLP",
+    170
+   ],
+   [
+    "LAWS, Brendan",
+    "Victorian Socialists",
+    1331
+   ],
+   [
+    "HASELGROVE, Salomae",
+    "Animal Justice Party",
+    448
+   ],
+   [
+    "TAVERNA, Jason",
+    "One Nation Victoria",
+    8539
+   ],
+   [
+    "NGUYEN, Lana",
+    "The Greens",
+    3626
+   ],
+   [
+    "CHITTEDI, Karthik Reddy",
+    "The Republican",
+    49
+   ],
+   [
+    "PATRIKEOS, Brett",
+    "The West Party",
+    293
+   ]
+  ],
+  "tcp": [
+   [
+    "CARROLL, Ben",
+    "Australian Labor Party",
+    14316
+   ],
+   [
+    "BYRNE, Samantha",
+    "Liberal",
+    25513
+   ]
+  ]
+ },
+ {
+  "s": "Northcote",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 53893,
+  "f": 43564,
+  "i": 2200,
+  "t": 45764,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "CIMBARO, Richard",
+    "Family First",
+    394
+   ],
+   [
+    "PENMAN, Jim",
+    "Libertarian (formerly Liberal Democrats)",
+    367
+   ],
+   [
+    "LARKIN, Kath",
+    "Victorian Socialists",
+    6270
+   ],
+   [
+    "PILLEY, Clive",
+    "I'm Voting to Avoid the Fine",
+    149
+   ],
+   [
+    "HILLMAN, Ian",
+    "",
+    342
+   ],
+   [
+    "BRADBURY, Christopher",
+    "One Nation Victoria",
+    2701
+   ],
+   [
+    "AWAD, Lynda",
+    "Liberal",
+    6991
+   ],
+   [
+    "THEOPHANOUS, Kat",
+    "Australian Labor Party",
+    10243
+   ],
+   [
+    "KAFEL, Hannah",
+    "Free Palestine",
+    146
+   ],
+   [
+    "GOME, Campbell",
+    "The Greens",
+    15961
+   ]
+  ],
+  "tcp": [
+   [
+    "THEOPHANOUS, Kat",
+    "Australian Labor Party",
+    17481
+   ],
+   [
+    "GOME, Campbell",
+    "The Greens",
+    26083
+   ]
+  ]
+ },
+ {
+  "s": "Oakleigh",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 54228,
+  "f": 46801,
+  "i": 1213,
+  "t": 48014,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "HSIEH, Hsiang-Han",
+    "The Greens",
+    9551
+   ],
+   [
+    "DIMOPOULOS, Steve",
+    "Australian Labor Party",
+    11848
+   ],
+   [
+    "JUNG, Martin",
+    "Liberal",
+    16665
+   ],
+   [
+    "CARTER, Brooke",
+    "One Nation Victoria",
+    6007
+   ],
+   [
+    "GRINTER, Matthew",
+    "Family First",
+    813
+   ],
+   [
+    "BUGTER, Rowdy",
+    "Victorian Socialists",
+    1917
+   ]
+  ],
+  "tcp": [
+   [
+    "DIMOPOULOS, Steve",
+    "Australian Labor Party",
+    22350
+   ],
+   [
+    "JUNG, Martin",
+    "Liberal",
+    24451
+   ]
+  ]
+ },
+ {
+  "s": "Ovens Valley",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 49586,
+  "f": 42400,
+  "i": 2762,
+  "t": 45162,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "McCURDY, Tim",
+    "The Nationals",
+    14977
+   ],
+   [
+    "FIDGE, Julian",
+    "Libertarian (formerly Liberal Democrats)",
+    910
+   ],
+   [
+    "MURPHY, Bronwyn",
+    "Victorian Socialists",
+    410
+   ],
+   [
+    "ROUEL, James",
+    "One Nation Victoria",
+    12393
+   ],
+   [
+    "MANNING, Steve",
+    "",
+    8540
+   ],
+   [
+    "NORTON-SMITH, Carol",
+    "Family First",
+    426
+   ],
+   [
+    "SMITH, Jennifer",
+    "Australian Labor Party",
+    2307
+   ],
+   [
+    "GILBERT, Benjamin",
+    "The Greens",
+    1953
+   ],
+   [
+    "LITCHFIELD, Sue",
+    "Animal Justice Party",
+    484
+   ]
+  ],
+  "tcp": [
+   [
+    "McCURDY, Tim",
+    "The Nationals",
+    27057
+   ],
+   [
+    "ROUEL, James",
+    "One Nation Victoria",
+    15343
+   ]
+  ]
+ },
+ {
+  "s": "Pakenham",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 55910,
+  "f": 45472,
+  "i": 3265,
+  "t": 48737,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "HAMALAINEN, Jesse",
+    "Labour DLP",
+    877
+   ],
+   [
+    "FRENCH, Raymond",
+    "",
+    394
+   ],
+   [
+    "HANDS, Kate",
+    "Libertarian (formerly Liberal Democrats)",
+    665
+   ],
+   [
+    "OGDEN, Lucas",
+    "",
+    497
+   ],
+   [
+    "GRIGG, Stephanie",
+    "Victorian Socialists",
+    1009
+   ],
+   [
+    "SOLIVEN, Alessandra",
+    "Australian Labor Party",
+    6305
+   ],
+   [
+    "DYSON, Radmila",
+    "Liberal",
+    14854
+   ],
+   [
+    "YAWARI, Nasser",
+    "The Greens",
+    5647
+   ],
+   [
+    "PICKERING, Warren",
+    "One Nation Victoria",
+    14712
+   ],
+   [
+    "DAVIES, Stephanie",
+    "",
+    512
+   ]
+  ],
+  "tcp": [
+   [
+    "DYSON, Radmila",
+    "Liberal",
+    27134
+   ],
+   [
+    "PICKERING, Warren",
+    "One Nation Victoria",
+    16847
+   ]
+  ]
+ },
+ {
+  "s": "Pascoe Vale",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 52169,
+  "f": 42779,
+  "i": 2404,
+  "t": 45183,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "HICKEY, Amanda",
+    "Free Palestine",
+    450
+   ],
+   [
+    "LAWRENCE, Stuart",
+    "Climate Action Now",
+    178
+   ],
+   [
+    "CIANFLONE, Anthony",
+    "Australian Labor Party",
+    9808
+   ],
+   [
+    "GANCI, Rosemarie Pauline",
+    "One Nation Victoria",
+    5333
+   ],
+   [
+    "PANOPOULOS, Angelica",
+    "The Greens",
+    12524
+   ],
+   [
+    "ASHTON, Kathrine",
+    "Family First",
+    399
+   ],
+   [
+    "ANDREWARTHA, Jacob",
+    "Socialist Alliance",
+    667
+   ],
+   [
+    "HAUPT, Kerry",
+    "I'm Voting to Avoid the Fine",
+    275
+   ],
+   [
+    "SHAMSILI, Yasemin",
+    "Victorian Socialists",
+    4945
+   ],
+   [
+    "TAGGAR, Rohit",
+    "Liberal",
+    8200
+   ]
+  ],
+  "tcp": [
+   [
+    "CIANFLONE, Anthony",
+    "Australian Labor Party",
+    12549
+   ],
+   [
+    "PANOPOULOS, Angelica",
+    "The Greens",
+    15792
+   ]
+  ]
+ },
+ {
+  "s": "Point Cook",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 55756,
+  "f": 46643,
+  "i": 3034,
+  "t": 49677,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "LAINE, Taylor",
+    "Victorian Socialists",
+    2250
+   ],
+   [
+    "GRECH, Mark",
+    "The West Party",
+    1339
+   ],
+   [
+    "KELLY, Paul",
+    "Labour DLP",
+    583
+   ],
+   [
+    "HILAKARI, Mathew",
+    "Australian Labor Party",
+    11929
+   ],
+   [
+    "ALLE, Kirti",
+    "The Republican",
+    120
+   ],
+   [
+    "KRISHNA PANDI, Ponraj",
+    "The Greens",
+    5098
+   ],
+   [
+    "MEURE, Keith",
+    "Family First",
+    856
+   ],
+   [
+    "REDDY, Raja",
+    "Liberal",
+    14636
+   ],
+   [
+    "REID, Cameron",
+    "One Nation Victoria",
+    9832
+   ]
+  ],
+  "tcp": [
+   [
+    "HILAKARI, Mathew",
+    "Australian Labor Party",
+    19453
+   ],
+   [
+    "REDDY, Raja",
+    "Liberal",
+    25231
+   ]
+  ]
+ },
+ {
+  "s": "Polwarth",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 55081,
+  "f": 44244,
+  "i": 2056,
+  "t": 46300,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "TOLLEY, Lula",
+    "Victorian Socialists",
+    1108
+   ],
+   [
+    "RIORDAN, Richard",
+    "Liberal",
+    19061
+   ],
+   [
+    "HUSSEIN, Hutch",
+    "Australian Labor Party",
+    5928
+   ],
+   [
+    "HOLDEN, Jesse",
+    "The Greens",
+    8097
+   ],
+   [
+    "CARBINS, Brenton",
+    "Citizens Party",
+    254
+   ],
+   [
+    "MALCOLM, Anna",
+    "One Nation Victoria",
+    9093
+   ],
+   [
+    "COLLA, Vince",
+    "Family First",
+    703
+   ]
+  ],
+  "tcp": [
+   [
+    "RIORDAN, Richard",
+    "Liberal",
+    27415
+   ],
+   [
+    "HOLDEN, Jesse",
+    "The Greens",
+    16444
+   ]
+  ]
+ },
+ {
+  "s": "Prahran",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 49678,
+  "f": 38854,
+  "i": 2601,
+  "t": 41455,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "FINNIGAN, Tosh-Jake",
+    "",
+    215
+   ],
+   [
+    "O'NEILL, G. Daniel",
+    "Animal Justice Party",
+    627
+   ],
+   [
+    "LEETON WATTS, George",
+    "",
+    289
+   ],
+   [
+    "WESTAWAY, Rachel",
+    "Liberal",
+    15626
+   ],
+   [
+    "MENADUE, Alan",
+    "",
+    93
+   ],
+   [
+    "WONG, Nicholas",
+    "Climate Action Now",
+    113
+   ],
+   [
+    "JONES, Daniel",
+    "Free Palestine",
+    146
+   ],
+   [
+    "DICKS, Max",
+    "",
+    253
+   ],
+   [
+    "DOUEIHI, Clayton",
+    "Victorian Socialists",
+    1773
+   ],
+   [
+    "JONAS, Morgan",
+    "Safety Victoria \u2013 Violent Crime Prevention",
+    263
+   ],
+   [
+    "VIRSU, Shaun",
+    "One Nation Victoria",
+    2745
+   ],
+   [
+    "HOPPER, Meghan",
+    "Australian Labor Party",
+    4877
+   ],
+   [
+    "DI CAMILLO, Angelica",
+    "The Greens",
+    11834
+   ]
+  ],
+  "tcp": [
+   [
+    "WESTAWAY, Rachel",
+    "Liberal",
+    19194
+   ],
+   [
+    "DI CAMILLO, Angelica",
+    "The Greens",
+    18346
+   ]
+  ]
+ },
+ {
+  "s": "Preston",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 53545,
+  "f": 35910,
+  "i": 3340,
+  "t": 39250,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "DATE, Tim",
+    "I'm Voting to Avoid the Fine",
+    602
+   ],
+   [
+    "CHIN, Zheng",
+    "",
+    1948
+   ],
+   [
+    "AL KATRANJI, Hamza",
+    "Liberal",
+    7137
+   ],
+   [
+    "VALENCIA, Julio",
+    "Family First",
+    501
+   ],
+   [
+    "FOWLES, William",
+    "",
+    92
+   ],
+   [
+    "SANGARYA, Loki",
+    "The Greens",
+    7291
+   ],
+   [
+    "ASHMORE, Serena",
+    "Victorian Socialists",
+    5106
+   ],
+   [
+    "BRYANT, Mark",
+    "Free Palestine",
+    200
+   ],
+   [
+    "GUARDIANI, Franco",
+    "One Nation Victoria",
+    4596
+   ],
+   [
+    "DOWER, Simon",
+    "Climate Action Now",
+    112
+   ],
+   [
+    "LAMBERT, Nathan",
+    "Australian Labor Party",
+    8325
+   ]
+  ],
+  "tcp": [
+   [
+    "SANGARYA, Loki",
+    "The Greens",
+    20465
+   ],
+   [
+    "LAMBERT, Nathan",
+    "Australian Labor Party",
+    15445
+   ]
+  ]
+ },
+ {
+  "s": "Richmond",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 49900,
+  "f": 40138,
+  "i": 2022,
+  "t": 42160,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "RINDFLEISH, Harrison",
+    "One Nation Victoria",
+    2418
+   ],
+   [
+    "APONSO, Charles",
+    "Liberal",
+    9231
+   ],
+   [
+    "DITE, Chris",
+    "Victorian Socialists",
+    4140
+   ],
+   [
+    "MCKENZIE, Sarah",
+    "Australian Labor Party",
+    7373
+   ],
+   [
+    "MAYNARD, Christine",
+    "",
+    208
+   ],
+   [
+    "GRAY, Bernadette",
+    "Libertarian (formerly Liberal Democrats)",
+    179
+   ],
+   [
+    "PEAD-PHILIPSON, Jack",
+    "Australian Democrats",
+    587
+   ],
+   [
+    "de VIETRI, Gabrielle",
+    "The Greens",
+    15245
+   ],
+   [
+    "MEYER, David",
+    "",
+    757
+   ]
+  ],
+  "tcp": [
+   [
+    "MCKENZIE, Sarah",
+    "Australian Labor Party",
+    15787
+   ],
+   [
+    "de VIETRI, Gabrielle",
+    "The Greens",
+    24193
+   ]
+  ]
+ },
+ {
+  "s": "Ringwood",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 54911,
+  "f": 48057,
+  "i": 2304,
+  "t": 50361,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "HALSE, Rachel",
+    "Australian Labor Party",
+    8692
+   ],
+   [
+    "McGOWAN, Nick",
+    "Liberal",
+    19713
+   ],
+   [
+    "NORTON, Christopher William",
+    "Labour DLP",
+    256
+   ],
+   [
+    "HUANG, Elaine",
+    "Family First",
+    956
+   ],
+   [
+    "CUTTS, Prue",
+    "",
+    3017
+   ],
+   [
+    "MILLS, Amy",
+    "The Greens",
+    7835
+   ],
+   [
+    "O'CONNOR, John",
+    "One Nation Victoria",
+    5285
+   ],
+   [
+    "WALKER, Lyndon",
+    "Animal Justice Party",
+    623
+   ],
+   [
+    "GARDNER, Jack",
+    "Victorian Socialists",
+    1680
+   ]
+  ],
+  "tcp": [
+   [
+    "HALSE, Rachel",
+    "Australian Labor Party",
+    19315
+   ],
+   [
+    "McGOWAN, Nick",
+    "Liberal",
+    28742
+   ]
+  ]
+ },
+ {
+  "s": "Ripon",
+  "u": "Saturday, 5 December 2026 16:45:11",
+  "e": 54525,
+  "f": 43967,
+  "i": 4294,
+  "t": 48261,
+  "dec": false,
+  "rm": true,
+  "fp": [
+   [
+    "WOJTKOWSKI, Krzysztof",
+    "Shooters, Fishers and Farmers Party Victoria",
+    1112
+   ],
+   [
+    "QUINCE, Bernard",
+    "",
+    181
+   ],
+   [
+    "MCGRATH, Mark",
+    "Family First",
+    731
+   ],
+   [
+    "SKRUZNY, Ronald",
+    "Labour DLP",
+    235
+   ],
+   [
+    "BRENNAN-JONES, Taylah",
+    "Victorian Socialists",
+    745
+   ],
+   [
+    "BARRY, Jeff",
+    "Libertarian (formerly Liberal Democrats)",
+    204
+   ],
+   [
+    "ANDREI, Trevor Scott",
+    "",
+    146
+   ],
+   [
+    "HAYLETT, Martha",
+    "Australian Labor Party",
+    7741
+   ],
+   [
+    "DRYLIE, Tim",
+    "The Greens",
+    4257
+   ],
+   [
+    "BUXTON, Donna",
+    "One Nation Victoria",
+    14325
+   ],
+   [
+    "READ, Megan",
+    "Liberal",
+    10658
+   ],
+   [
+    "ARMSTRONG, Jo",
+    "The Nationals",
+    3632
+   ]
+  ],
+  "tcp": []
+ },
+ {
+  "s": "Rowville",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 50564,
+  "f": 44320,
+  "i": 2053,
+  "t": 46373,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "MASSEY, David",
+    "The Greens",
+    5332
+   ],
+   [
+    "WILLIAMS, Max",
+    "Liberal",
+    21755
+   ],
+   [
+    "DOBRZYNSKI, Fiona",
+    "Family First",
+    1192
+   ],
+   [
+    "SHAHBAZ, Muhammad",
+    "Australian Labor Party",
+    6704
+   ],
+   [
+    "WATT, Bradley",
+    "One Nation Victoria",
+    7951
+   ],
+   [
+    "ROBSON, Scott",
+    "Libertarian (formerly Liberal Democrats)",
+    353
+   ],
+   [
+    "HIEMSTRA, Lars",
+    "Victorian Socialists",
+    1033
+   ]
+  ],
+  "tcp": [
+   [
+    "WILLIAMS, Max",
+    "Liberal",
+    32139
+   ],
+   [
+    "SHAHBAZ, Muhammad",
+    "Australian Labor Party",
+    12181
+   ]
+  ]
+ },
+ {
+  "s": "Sandringham",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 49842,
+  "f": 43909,
+  "i": 723,
+  "t": 44632,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "STEVENSON, Lauren",
+    "Victorian Socialists",
+    1569
+   ],
+   [
+    "FOTAKIS, Timon",
+    "The Greens",
+    7387
+   ],
+   [
+    "ROWSWELL, Brad",
+    "Liberal",
+    24168
+   ],
+   [
+    "SAGRIS-DESMOND, Anastasia",
+    "Australian Labor Party",
+    6287
+   ],
+   [
+    "BLIGHT, Anthony",
+    "One Nation Victoria",
+    4498
+   ]
+  ],
+  "tcp": [
+   [
+    "ROWSWELL, Brad",
+    "Liberal",
+    30370
+   ],
+   [
+    "SAGRIS-DESMOND, Anastasia",
+    "Australian Labor Party",
+    13539
+   ]
+  ]
+ },
+ {
+  "s": "Shepparton",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 52626,
+  "f": 42232,
+  "i": 3304,
+  "t": 45536,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "SALI, Shane",
+    "The Nationals",
+    18536
+   ],
+   [
+    "WHITE, Alison",
+    "Family First",
+    681
+   ],
+   [
+    "VERNEY, Grace",
+    "The Greens",
+    1820
+   ],
+   [
+    "HOCKING, Karen",
+    "Victorian Socialists",
+    495
+   ],
+   [
+    "COSTA, Lou",
+    "",
+    4641
+   ],
+   [
+    "FIN, Cayla",
+    "Australian Labor Party",
+    2454
+   ],
+   [
+    "BRYANT, Phillip",
+    "One Nation Victoria",
+    12993
+   ],
+   [
+    "MURPHY-GINGER, Faith",
+    "Animal Justice Party",
+    368
+   ],
+   [
+    "VARKEY, Johnson",
+    "",
+    244
+   ]
+  ],
+  "tcp": [
+   [
+    "SALI, Shane",
+    "The Nationals",
+    27232
+   ],
+   [
+    "BRYANT, Phillip",
+    "One Nation Victoria",
+    15000
+   ]
+  ]
+ },
+ {
+  "s": "South Barwon",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 61036,
+  "f": 50684,
+  "i": 2504,
+  "t": 53188,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "THISTLETON, Rebecca",
+    "Australian Labor Party",
+    8744
+   ],
+   [
+    "NELSON, Ron",
+    "",
+    2821
+   ],
+   [
+    "BARRON, Alan",
+    "Family First",
+    1028
+   ],
+   [
+    "HEDLEY, Freya",
+    "Socialist Alliance",
+    379
+   ],
+   [
+    "GORMAN, Madilyn",
+    "Victorian Socialists",
+    1186
+   ],
+   [
+    "GEARD, Josh",
+    "One Nation Victoria",
+    9847
+   ],
+   [
+    "SCHERRER, Izzy",
+    "The Greens",
+    9290
+   ],
+   [
+    "PETTIT, Libby",
+    "Liberal",
+    17389
+   ]
+  ],
+  "tcp": [
+   [
+    "THISTLETON, Rebecca",
+    "Australian Labor Party",
+    19549
+   ],
+   [
+    "PETTIT, Libby",
+    "Liberal",
+    30330
+   ]
+  ]
+ },
+ {
+  "s": "South West Coast",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 54428,
+  "f": 47504,
+  "i": 1526,
+  "t": 49030,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "BUCHAN, Tamhas",
+    "Family First",
+    1244
+   ],
+   [
+    "HUGHES, Richard",
+    "One Nation Victoria",
+    13180
+   ],
+   [
+    "GOVANSTONE, Andrew",
+    "Australian Labor Party",
+    5697
+   ],
+   [
+    "WATTS, Silver Rose",
+    "The Greens",
+    5445
+   ],
+   [
+    "BRITNELL, Roma",
+    "Liberal",
+    20814
+   ],
+   [
+    "SHEPPARD, Hera",
+    "Victorian Socialists",
+    1124
+   ]
+  ],
+  "tcp": [
+   [
+    "HUGHES, Richard",
+    "One Nation Victoria",
+    15800
+   ],
+   [
+    "BRITNELL, Roma",
+    "Liberal",
+    31285
+   ]
+  ]
+ },
+ {
+  "s": "St Albans",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 47825,
+  "f": 33939,
+  "i": 3593,
+  "t": 37532,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "WALKER, Lu\u00e2n",
+    "The West Party",
+    1352
+   ],
+   [
+    "HUYNH, Thuc Bao",
+    "The Greens",
+    3950
+   ],
+   [
+    "NGUYEN, Leanna",
+    "Victorian Socialists",
+    2434
+   ],
+   [
+    "SULEYMAN, Natalie",
+    "Australian Labor Party",
+    10304
+   ],
+   [
+    "DUNSTAN, Rob",
+    "Liberal",
+    8828
+   ],
+   [
+    "JANTEN, Kerry",
+    "",
+    237
+   ],
+   [
+    "HAKIZIMANA, Alex",
+    "Family First",
+    623
+   ],
+   [
+    "COWELL, John",
+    "One Nation Victoria",
+    6050
+   ],
+   [
+    "DAVINDER KAUR",
+    "The Republican",
+    161
+   ]
+  ],
+  "tcp": [
+   [
+    "SULEYMAN, Natalie",
+    "Australian Labor Party",
+    17618
+   ],
+   [
+    "DUNSTAN, Rob",
+    "Liberal",
+    16319
+   ]
+  ]
+ },
+ {
+  "s": "Sunbury",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 51664,
+  "f": 41590,
+  "i": 3360,
+  "t": 44950,
+  "dec": false,
+  "rm": true,
+  "fp": [
+   [
+    "BREMNER, Adam",
+    "Victorian Socialists",
+    2561
+   ],
+   [
+    "DABROWSKI, Elita",
+    "One Nation Victoria",
+    12744
+   ],
+   [
+    "VINE, Geoff",
+    "The West Party",
+    269
+   ],
+   [
+    "COTTOM, Simmone",
+    "Liberal",
+    12570
+   ],
+   [
+    "BULL, Josh",
+    "Australian Labor Party",
+    7142
+   ],
+   [
+    "MOHR, Rohanna",
+    "Animal Justice Party",
+    720
+   ],
+   [
+    "BETHI, Bhasker Reddy",
+    "The Republican",
+    54
+   ],
+   [
+    "STAFFORD, John",
+    "Labour DLP",
+    374
+   ],
+   [
+    "MEDCRAFT, Steve Jack",
+    "",
+    438
+   ],
+   [
+    "GRANGER-BROWN, Lauren",
+    "The Greens",
+    3925
+   ],
+   [
+    "BATRES, Elmer",
+    "Family First",
+    793
+   ]
+  ],
+  "tcp": []
+ },
+ {
+  "s": "Sydenham",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 64794,
+  "f": 47167,
+  "i": 5394,
+  "t": 52561,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "VANDENBERG, Ashleigh",
+    "",
+    1190
+   ],
+   [
+    "CROES, Nancy G",
+    "Family First",
+    1361
+   ],
+   [
+    "LANKALA KENDERLA, Laxmi",
+    "The Republican",
+    192
+   ],
+   [
+    "LANCASHIRE, Bruce",
+    "The West Party",
+    467
+   ],
+   [
+    "KERR, Maria",
+    "",
+    1115
+   ],
+   [
+    "BAUCH, Joh",
+    "One Nation Victoria",
+    12317
+   ],
+   [
+    "MOUSSI, Nathalie",
+    "Liberal",
+    13455
+   ],
+   [
+    "SINCLAIR, Brandon",
+    "Labour DLP",
+    594
+   ],
+   [
+    "POON, Bruce",
+    "Animal Justice Party",
+    581
+   ],
+   [
+    "RASIC, Uros",
+    "Australian Labor Party",
+    9851
+   ],
+   [
+    "JANE, Maggie",
+    "The Greens",
+    4403
+   ],
+   [
+    "KHAN, Shania",
+    "Victorian Socialists",
+    1641
+   ]
+  ],
+  "tcp": [
+   [
+    "MOUSSI, Nathalie",
+    "Liberal",
+    29310
+   ],
+   [
+    "RASIC, Uros",
+    "Australian Labor Party",
+    17857
+   ]
+  ]
+ },
+ {
+  "s": "Tarneit",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 60755,
+  "f": 47764,
+  "i": 4936,
+  "t": 52700,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "MOINUDDIN, Aijaz",
+    "",
+    631
+   ],
+   [
+    "WIGHT, Dylan",
+    "Australian Labor Party",
+    10402
+   ],
+   [
+    "ISLAM, SM Zaberul",
+    "",
+    250
+   ],
+   [
+    "ELSBURY, Andrew",
+    "The West Party",
+    1909
+   ],
+   [
+    "VAN KEULEN, Leah",
+    "Victorian Socialists",
+    1998
+   ],
+   [
+    "NIYONGABIRE, Horizana",
+    "Family First",
+    945
+   ],
+   [
+    "AHMED, Rahima Ibrahim",
+    "",
+    264
+   ],
+   [
+    "RAHN, Maurita",
+    "Animal Justice Party",
+    451
+   ],
+   [
+    "VILLAGONZALO, Walter",
+    "One Nation Victoria",
+    9444
+   ],
+   [
+    "RIFAI, A. Raheem",
+    "The Greens",
+    7447
+   ],
+   [
+    "UPPARLAPALLE, Venkat Ram",
+    "Liberal",
+    13687
+   ],
+   [
+    "SUDHAGANI, Sindhu",
+    "The Republican",
+    336
+   ]
+  ],
+  "tcp": [
+   [
+    "WIGHT, Dylan",
+    "Australian Labor Party",
+    21519
+   ],
+   [
+    "UPPARLAPALLE, Venkat Ram",
+    "Liberal",
+    26245
+   ]
+  ]
+ },
+ {
+  "s": "Thomastown",
+  "u": "Saturday, 5 December 2026 16:45:13",
+  "e": 56190,
+  "f": 41554,
+  "i": 2252,
+  "t": 43806,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "RANCIE, Rob",
+    "Family First",
+    1724
+   ],
+   [
+    "STOJCEVSKI, Belinda",
+    "Liberal",
+    11534
+   ],
+   [
+    "ANTHONY, Nadia",
+    "One Nation Victoria",
+    8709
+   ],
+   [
+    "REDDY, Priya",
+    "Victorian Socialists",
+    4229
+   ],
+   [
+    "HALFPENNY, Bronwyn",
+    "Australian Labor Party",
+    11004
+   ],
+   [
+    "TREWELLA, Gavin",
+    "The Greens",
+    4354
+   ]
+  ],
+  "tcp": [
+   [
+    "STOJCEVSKI, Belinda",
+    "Liberal",
+    22214
+   ],
+   [
+    "HALFPENNY, Bronwyn",
+    "Australian Labor Party",
+    19339
+   ]
+  ]
+ },
+ {
+  "s": "Warrandyte",
+  "u": "Saturday, 5 December 2026 16:45:14",
+  "e": 52068,
+  "f": 45487,
+  "i": 1171,
+  "t": 46658,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "STANLEY, John",
+    "Victorian Socialists",
+    1416
+   ],
+   [
+    "WERNER, Nicole",
+    "Liberal",
+    25275
+   ],
+   [
+    "PATERSON, Rebecca",
+    "Australian Labor Party",
+    6315
+   ],
+   [
+    "SCHWAB, Caleb",
+    "Libertarian (formerly Liberal Democrats)",
+    411
+   ],
+   [
+    "MURADIAN, Vanessa",
+    "The Greens",
+    6191
+   ],
+   [
+    "BURNSIDE, Mark",
+    "One Nation Victoria",
+    5879
+   ]
+  ],
+  "tcp": [
+   [
+    "WERNER, Nicole",
+    "Liberal",
+    32924
+   ],
+   [
+    "PATERSON, Rebecca",
+    "Australian Labor Party",
+    12563
+   ]
+  ]
+ },
+ {
+  "s": "Wendouree",
+  "u": "Saturday, 5 December 2026 16:45:15",
+  "e": 53581,
+  "f": 45577,
+  "i": 2367,
+  "t": 47944,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "ADDISON, Juliana",
+    "Australian Labor Party",
+    11035
+   ],
+   [
+    "ROBINSON, Stuart",
+    "One Nation Victoria",
+    10604
+   ],
+   [
+    "BYRNE, Ruth",
+    "Family First",
+    1253
+   ],
+   [
+    "MEAGHER, Chris",
+    "Victorian Socialists",
+    1456
+   ],
+   [
+    "RONAN, Gav",
+    "Liberal",
+    12825
+   ],
+   [
+    "COLLINS, Melissa",
+    "Animal Justice Party",
+    1085
+   ],
+   [
+    "BURNS, Ellen",
+    "The Greens",
+    7319
+   ]
+  ],
+  "tcp": [
+   [
+    "ADDISON, Juliana",
+    "Australian Labor Party",
+    20305
+   ],
+   [
+    "RONAN, Gav",
+    "Liberal",
+    25272
+   ]
+  ]
+ },
+ {
+  "s": "Werribee",
+  "u": "Saturday, 5 December 2026 16:45:15",
+  "e": 62801,
+  "f": 51102,
+  "i": 3686,
+  "t": 54788,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "HOPPER, Paul",
+    "The West Party",
+    4200
+   ],
+   [
+    "KUMAR, Tushar",
+    "The Greens",
+    5337
+   ],
+   [
+    "PATERAS, Paul",
+    "One Nation Victoria",
+    11925
+   ],
+   [
+    "CLARK, Reece",
+    "Liberal",
+    13203
+   ],
+   [
+    "EMERSON, Matt",
+    "Family First",
+    1476
+   ],
+   [
+    "LISTER, John",
+    "Australian Labor Party",
+    11375
+   ],
+   [
+    "ORCHARD, Jeremy",
+    "Labour DLP",
+    374
+   ],
+   [
+    "MUNRO, Sue",
+    "Victorian Socialists",
+    2719
+   ],
+   [
+    "RAIZADA, Monica Sharma",
+    "",
+    328
+   ],
+   [
+    "KAYAGURLA, Sandhya",
+    "The Republican",
+    165
+   ]
+  ],
+  "tcp": [
+   [
+    "CLARK, Reece",
+    "Liberal",
+    29241
+   ],
+   [
+    "LISTER, John",
+    "Australian Labor Party",
+    21750
+   ]
+  ]
+ },
+ {
+  "s": "Williamstown",
+  "u": "Saturday, 5 December 2026 16:45:16",
+  "e": 50405,
+  "f": 42079,
+  "i": 2882,
+  "t": 44961,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "MARTIN, Oskar",
+    "Victorian Socialists",
+    2976
+   ],
+   [
+    "HOCKING, Ben",
+    "The Greens",
+    7201
+   ],
+   [
+    "O'REGAN, Bruce",
+    "Family First",
+    591
+   ],
+   [
+    "LOUGHNAN, Catherine",
+    "One Nation Victoria",
+    6688
+   ],
+   [
+    "YARRA, Sagar Reddy",
+    "The Republican",
+    66
+   ],
+   [
+    "GANNON, Gill",
+    "The West Party",
+    3318
+   ],
+   [
+    "HORNE, Melissa",
+    "Australian Labor Party",
+    8853
+   ],
+   [
+    "BRIFFA, Tony",
+    "",
+    3206
+   ],
+   [
+    "LINDEMANN, Paul",
+    "Liberal",
+    9180
+   ]
+  ],
+  "tcp": []
+ },
+ {
+  "s": "Yan Yean",
+  "u": "Saturday, 5 December 2026 16:45:16",
+  "e": 57294,
+  "f": 46479,
+  "i": 2381,
+  "t": 48860,
+  "dec": false,
+  "rm": false,
+  "fp": [
+   [
+    "KATHAGE, Lauren",
+    "Australian Labor Party",
+    8797
+   ],
+   [
+    "JOHNSON, Jeremy",
+    "One Nation Victoria",
+    13462
+   ],
+   [
+    "BELL, Andrew",
+    "Victorian Socialists",
+    996
+   ],
+   [
+    "HALL, James",
+    "Family First",
+    994
+   ],
+   [
+    "OKATAN, Sinan",
+    "Animal Justice Party",
+    942
+   ],
+   [
+    "DOW, Amanda",
+    "Liberal",
+    16519
+   ],
+   [
+    "MOHAMMED, Gufran",
+    "The Greens",
+    4542
+   ],
+   [
+    "CHEERS, Troy",
+    "Libertarian (formerly Liberal Democrats)",
+    227
+   ]
+  ],
+  "tcp": [
+   [
+    "KATHAGE, Lauren",
+    "Australian Labor Party",
+    16635
+   ],
+   [
+    "DOW, Amanda",
+    "Liberal",
+    29844
+   ]
+  ]
+ }
+]
